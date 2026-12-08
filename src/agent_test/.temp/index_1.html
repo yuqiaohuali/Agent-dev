@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智学云课堂 - 在线教育平台官网</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif; background: #f5f7fa; color: #333; }
+  a { text-decoration: none; color: inherit; }
+
+  /* 顶部导航 */
+  header { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.06); position: sticky; top: 0; z-index: 100; }
+  .nav-wrap { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; height: 64px; }
+  .logo { font-size: 22px; font-weight: bold; color: #2563eb; display: flex; align-items: center; gap: 8px; }
+  .logo span.icon { font-size: 26px; }
+  .tabs { display: flex; gap: 8px; }
+  .tab-btn { padding: 10px 22px; border: none; background: transparent; font-size: 16px; cursor: pointer; border-radius: 8px; color: #555; transition: all .2s; }
+  .tab-btn:hover { color: #2563eb; background: #eff6ff; }
+  .tab-btn.active { color: #fff; background: #2563eb; font-weight: bold; }
+
+  /* 页面容器 */
+  main { max-width: 1200px; margin: 0 auto; padding: 24px 20px 60px; }
+  .page { display: none; animation: fadeIn .35s ease; }
+  .page.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+  /* Banner */
+  .banner { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; border-radius: 16px; padding: 48px 40px; margin-bottom: 32px; }
+  .banner h1 { font-size: 32px; margin-bottom: 12px; }
+  .banner p { font-size: 16px; opacity: .9; margin-bottom: 20px; }
+  .banner .btn { display: inline-block; background: #fff; color: #2563eb; padding: 10px 28px; border-radius: 24px; font-weight: bold; }
+
+  /* 模块标题 */
+  .section { margin-bottom: 40px; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: bold; margin-bottom: 18px; }
+  .section-title .bar { width: 5px; height: 22px; background: #2563eb; border-radius: 3px; }
+  .section-title .tag { font-size: 12px; font-weight: normal; color: #fff; background: #f97316; padding: 2px 10px; border-radius: 10px; }
+
+  /* 课程卡片 */
+  .course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+  .card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.05); transition: transform .2s, box-shadow .2s; }
+  .card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+  .card .cover { height: 120px; display: flex; align-items: center; justify-content: center; font-size: 42px; color: #fff; }
+  .c1 { background: linear-gradient(135deg,#3b82f6,#06b6d4); }
+  .c2 { background: linear-gradient(135deg,#8b5cf6,#ec4899); }
+  .c3 { background: linear-gradient(135deg,#f59e0b,#ef4444); }
+  .c4 { background: linear-gradient(135deg,#10b981,#3b82f6); }
+  .c5 { background: linear-gradient(135deg,#6366f1,#a855f7); }
+  .c6 { background: linear-gradient(135deg,#14b8a6,#84cc16); }
+  .card .body { padding: 16px; }
+  .card h3 { font-size: 16px; margin-bottom: 8px; }
+  .card .desc { font-size: 13px; color: #888; margin-bottom: 12px; line-height: 1.5; height: 40px; overflow: hidden; }
+  .card .meta { display: flex; justify-content: space-between; align-items: center; }
+  .price { color: #ef4444; font-weight: bold; font-size: 18px; }
+  .price .free { color: #10b981; }
+  .students { font-size: 12px; color: #999; }
+  .badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 4px; margin-right: 6px; margin-bottom: 8px; }
+  .badge.hot { background: #fee2e2; color: #ef4444; }
+  .badge.new { background: #dcfce7; color: #16a34a; }
+  .badge.boom { background: #ffedd5; color: #f97316; }
+  .badge.level { background: #eff6ff; color: #2563eb; }
+
+  /* 实战课 / 体系课 列表 */
+  .path-card { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,.05); display: flex; gap: 20px; align-items: flex-start; }
+  .path-card .icon { width: 64px; height: 64px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 30px; color: #fff; flex-shrink: 0; }
+  .path-card h3 { font-size: 18px; margin-bottom: 6px; }
+  .path-card p { font-size: 14px; color: #777; line-height: 1.6; }
+  .path-card .steps { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .path-card .steps span { background: #f1f5f9; color: #475569; font-size: 12px; padding: 4px 12px; border-radius: 12px; }
+
+  /* 关于我们 */
+  .about-hero { background: #fff; border-radius: 16px; padding: 40px; margin-bottom: 24px; box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+  .about-hero h2 { color: #2563eb; margin-bottom: 14px; }
+  .about-hero p { line-height: 1.9; color: #555; font-size: 15px; }
+  .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .info-card { background: #fff; border-radius: 12px; padding: 24px; box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+  .info-card h3 { font-size: 16px; color: #2563eb; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+  .info-card ul { list-style: none; }
+  .info-card li { font-size: 14px; color: #555; padding: 6px 0; line-height: 1.6; }
+  .info-card li b { color: #333; }
+
+  footer { background: #1e293b; color: #94a3b8; text-align: center; padding: 24px; font-size: 13px; line-height: 1.8; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <div class="logo"><span class="icon">🎓</span>智学云课堂</div>
+    <nav class="tabs">
+      <button class="tab-btn active" data-target="home">首页</button>
+      <button class="tab-btn" data-target="practice">实战课</button>
+      <button class="tab-btn" data-target="system">体系课</button>
+      <button class="tab-btn" data-target="about">关于我们</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ========== 首页 ========== -->
+  <section id="home" class="page active">
+    <div class="banner">
+      <h1>让学习更高效，让成长看得见</h1>
+      <p>汇聚一线大厂讲师 · 项目驱动教学 · 已服务 100 万+ 学员</p>
+      <a class="btn" href="javascript:void(0)" onclick="switchTab('practice')">立即开始学习 →</a>
+    </div>
+
+    <!-- 模块一：热门课程 -->
+    <div class="section">
+      <div class="section-title"><span class="bar"></span>🔥 热门课程 <span class="tag">TOP 榜</span></div>
+      <div class="course-grid">
+        <div class="card">
+          <div class="cover c1">🐍</div>
+          <div class="body">
+            <span class="badge hot">热门</span><span class="badge level">入门</span>
+            <h3>Python 零基础入门到精通</h3>
+            <p class="desc">从语法基础到爬虫、自动化办公，轻松掌握 Python 核心技能。</p>
+            <div class="meta"><span class="price">¥199</span><span class="students">32,580 人在学</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="cover c2">⚛️</div>
+          <div class="body">
+            <span class="badge hot">热门</span><span class="badge level">进阶</span>
+            <h3>Vue3 + TypeScript 前端实战</h3>
+            <p class="desc">组合式 API、Pinia、Vite 全家桶，构建企业级前端项目。</p>
+            <div class="meta"><span class="price">¥299</span><span class="students">21,436 人在学</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="cover c3">☕</div>
+          <div class="body">
+            <span class="badge hot">热门</span><span class="badge level">进阶</span>
+            <h3>Java 高并发与微服务架构</h3>
+            <p class="desc">Spring Cloud、分布式事务、性能调优，直击大厂面试要点。</p>
+            <div class="meta"><span class="price">¥399</span><span class="students">18,902 人在学</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 模块二：上新课程 -->
+    <div class="section">
+      <div class="section-title"><span class="bar"></span>✨ 上新课程 <span class="tag" style="background:#16a34a;">NEW</span></div>
+      <div class="course-grid">
+        <div class="card">
+          <div class="cover c4">🤖</div>
+          <div class="body">
+            <span class="badge new">新课</span><span class="badge level">前沿</span>
+            <h3>大模型应用开发：LangChain 实战</h3>
+            <p class="desc">RAG、Agent、Function Calling，手把手打造 AI 应用。</p>
+            <div class="meta"><span class="price">¥499</span><span class="students">3,206 人在学</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="cover c5">🦀</div>
+          <div class="body">
+            <span class="badge new">新课</span><span class="badge level">进阶</span>
+            <h3>Rust 系统编程入门</h3>
+            <p class="desc">所有权机制、异步编程，开启高性能系统开发之旅。</p>
+            <div class="meta"><span class="price">¥349</span><span class="students">1,875 人在学</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="cover c6">📊</div>
+          <div class="body">
+            <span class="badge new">新课</span><span class="badge level">入门</span>
+            <h3>数据分析与可视化实战</h3>
+            <p class="desc">Pandas + ECharts，从数据清洗到商业洞察一站式掌握。</p>
+            <div class="meta"><span class="price"><span class="free">限时免费</span></span><span class="students">5,642 人在学</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 模块三：爆款课程 -->
+    <div class="section">
+      <div class="section-title"><span class="bar"></span>💥 爆款课程 <span class="tag">销量冠军</span></div>
+      <div class="course-grid">
+        <div class="card">
+          <div class="cover c3">🚀</div>
+          <div class="body">
+            <span class="badge boom">爆款</span><span class="badge level">全阶段</span>
+            <h3>全栈工程师就业班</h3>
+            <p class="desc">前端 + 后端 + 部署运维，6 个月冲刺全栈开发岗位。</p>
+            <div class="meta"><span class="price">¥1999</span><span class="students">56,318 人在学</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="cover c1">🧠</div>
+          <div class="body">
+            <span class="badge boom">爆款</span><span class="badge level">进阶</span>
+            <h3>深度学习与 PyTorch 实战</h3>
+            <p class="desc">CNN、Transformer、模型部署，AI 工程师必备技能栈。</p>
+            <div class="meta"><span class="price">¥899</span><span class="students">42,077 人在学</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="cover c2">💼</div>
+          <div class="body">
+            <span class="badge boom">爆款</span><span class="badge level">面试</span>
+            <h3>大厂算法面试 300 题精讲</h3>
+            <p class="desc">高频真题 + 解题套路总结，offer 收割机的秘密武器。</p>
+            <div class="meta"><span class="price">¥599</span><span class="students">63,940 人在学</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 实战课 ========== -->
+  <section id="practice" class="page">
+    <div class="banner" style="background:linear-gradient(135deg,#0ea5e9,#10b981);">
+      <h1>实战课 · 项目驱动，学完即用</h1>
+      <p>每门课围绕一个真实企业级项目展开，边做边学，简历直接加分</p>
+    </div>
+    <div class="course-grid">
+      <div class="card">
+        <div class="cover c1">🛒</div>
+        <div class="body">
+          <span class="badge level">中级</span>
+          <h3>电商秒杀系统实战</h3>
+          <p class="desc">Redis 缓存、消息队列、限流降级，扛住百万级并发。</p>
+          <div class="meta"><span class="price">¥399</span><span class="students">12,300 人在学</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cover c4">💬</div>
+        <div class="body">
+          <span class="badge level">中级</span>
+          <h3>AI 智能客服机器人实战</h3>
+          <p class="desc">基于大模型 + 知识库检索，搭建可上线的智能问答系统。</p>
+          <div class="meta"><span class="price">¥499</span><span class="students">6,820 人在学</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cover c5">📱</div>
+        <div class="body">
+          <span class="badge level">初级</span>
+          <h3>跨平台 App 开发实战</h3>
+          <p class="desc">Flutter 从零开发一款社交 App，一套代码双端运行。</p>
+          <div class="meta"><span class="price">¥329</span><span class="students">9,455 人在学</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cover c3">🕷️</div>
+        <div class="body">
+          <span class="badge level">中级</span>
+          <h3>分布式爬虫系统实战</h3>
+          <p class="desc">Scrapy + 代理池 + 反爬攻防，日均采集千万级数据。</p>
+          <div class="meta"><span class="price">¥359</span><span class="students">8,132 人在学</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cover c6">📈</div>
+        <div class="body">
+          <span class="badge level">中级</span>
+          <h3>实时数据大屏实战</h3>
+          <p class="desc">Flink + Kafka + ECharts，构建企业级实时监控系统。</p>
+          <div class="meta"><span class="price">¥429</span><span class="students">4,976 人在学</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cover c2">🎮</div>
+        <div class="body">
+          <span class="badge level">初级</span>
+          <h3>Web 小游戏开发实战</h3>
+          <p class="desc">Canvas + 物理引擎，两周做出你自己的爆款小游戏。</p>
+          <div class="meta"><span class="price"><span class="free">免费</span></span><span class="students">15,208 人在学</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 体系课 ========== -->
+  <section id="system" class="page">
+    <div class="banner" style="background:linear-gradient(135deg,#7c3aed,#db2777);">
+      <h1>体系课 · 系统化学习路径</h1>
+      <p>从零基础到岗位胜任，科学规划每一个学习阶段，告别碎片化学习</p>
+    </div>
+
+    <div class="path-card">
+      <div class="icon c1">🌐</div>
+      <div>
+        <h3>前端工程师体系课 <span class="badge level">约 6 个月</span></h3>
+        <p>覆盖 HTML/CSS/JavaScript 基础、主流框架、工程化与性能优化，配套 4 个阶段项目与就业指导。</p>
+        <div class="steps"><span>阶段一：Web 基础</span><span>阶段二：JS 进阶</span><span>阶段三：Vue/React 框架</span><span>阶段四：工程化与实战</span></div>
+      </div>
+    </div>
+
+    <div class="path-card">
+      <div class="icon c3">☕</div>
+      <div>
+        <h3>Java 后端工程师体系课 <span class="badge level">约 8 个月</span></h3>
+        <p>从 Java 语法到 Spring 生态、数据库、中间件与微服务架构，对标一线大厂后端岗位要求。</p>
+        <div class="steps"><span>阶段一：Java 核心</span><span>阶段二：数据库与 ORM</span><span>阶段三：Spring 全家桶</span><span>阶段四：微服务与高并发</span></div>
+      </div>
+    </div>
+
+    <div class="path-card">
+      <div class="icon c4">🤖</div>
+      <div>
+        <h3>人工智能工程师体系课 <span class="badge level">约 10 个月</span></h3>
+        <p>数学基础、机器学习、深度学习到大模型应用开发，理论与工程实践并重，直达 AI 岗位。</p>
+        <div class="steps"><span>阶段一：Python 与数学基础</span><span>阶段二：机器学习</span><span>阶段三：深度学习</span><span>阶段四：大模型应用</span></div>
+      </div>
+    </div>
+
+    <div class="path-card">
+      <div class="icon c6">📊</div>
+      <div>
+        <h3>数据分析师体系课 <span class="badge level">约 4 个月</span></h3>
+        <p>SQL、Python 数据处理、统计分析与商业可视化，培养用数据驱动决策的核心能力。</p>
+        <div class="steps"><span>阶段一：SQL 与数据思维</span><span>阶段二：Python 数据分析</span><span>阶段三：可视化与报告</span><span>阶段四：商业分析实战</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 关于我们 ========== -->
+  <section id="about" class="page">
+    <div class="about-hero">
+      <h2>关于智学云课堂</h2>
+      <p>
+        智学云课堂成立于 2018 年，是一家专注于 IT 与人工智能领域的在线教育平台。我们秉承"项目驱动、学以致用"的教学理念，
+        汇聚来自一线互联网企业的资深讲师，为学员提供实战课、体系课等高质量课程内容。
+        截至目前，平台已累计服务超过 100 万名学员，帮助数万名学员成功入职心仪企业。
+        我们的使命是：让每个人都能享受优质、高效、可负担的技术教育。
+      </p>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>📞 联系方式</h3>
+        <ul>
+          <li><b>客服热线：</b>400-888-6666（周一至周日 9:00-21:00）</li>
+          <li><b>商务合作：</b>bd@zhixueyun.example.com</li>
+          <li><b>客服邮箱：</b>support@zhixueyun.example.com</li>
+          <li><b>讲师入驻：</b>teacher@zhixueyun.example.com</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>🏢 公司信息</h3>
+        <ul>
+          <li><b>公司名称：</b>智学云教育科技有限公司</li>
+          <li><b>成立时间：</b>2018 年 6 月</li>
+          <li><b>总部地址：</b>北京市海淀区中关村科技园智学大厦 18 层</li>
+          <li><b>邮政编码：</b>100080</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>💬 官方渠道</h3>
+        <ul>
+          <li><b>微信公众号：</b>智学云课堂</li>
+          <li><b>官方微博：</b>@智学云课堂官方</li>
+          <li><b>B 站账号：</b>智学云课堂官方号</li>
+          <li><b>学习交流群：</b>添加客服微信 zhixue-helper 入群</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>🤝 加入我们</h3>
+        <ul>
+          <li><b>招聘邮箱：</b>hr@zhixueyun.example.com</li>
+          <li><b>热招岗位：</b>课程教研、前端/后端工程师、课程运营</li>
+          <li><b>投诉建议：</b>feedback@zhixueyun.example.com</li>
+          <li><b>工作时间：</b>周一至周五 9:30-18:30</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  智学云教育科技有限公司 © 2018-2025 版权所有<br>
+  京ICP备00000000号-1 · 京公网安备 11000000000000号 · 客服热线：400-888-6666
+</footer>
+
+<script>
+  function switchTab(target) {
+    document.querySelectorAll('.tab-btn').forEach(function (btn) {
+      btn.classList.toggle('active', btn.dataset.target === target);
+    });
+    document.querySelectorAll('.page').forEach(function (page) {
+      page.classList.toggle('active', page.id === target);
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  document.querySelectorAll('.tab-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () { switchTab(btn.dataset.target); });
+  });
+</script>
+
+</body>
+</html>

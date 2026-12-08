@@ -1,0 +1,1111 @@
+- generic [active] [ref=e1]:
+  - link "欢迎进入 百度一下，你就知道，盲人用户进入读屏幕模式请按快捷键Ctrl加Alt加R；阅读详细操作说明请按快捷键Ctrl加Alt加问号键。":
+    - /url: javascript:void(0)
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic:
+        - generic [ref=e146]:
+          - link "百度首页" [ref=e147] [cursor=pointer]:
+            - /url: /
+          - link "设置" [ref=e148] [cursor=pointer]:
+            - /url: javascript:;
+          - link "登录" [ref=e149] [cursor=pointer]:
+            - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F&sms=5
+        - text: 
+      - generic [ref=e25]:
+        - generic:
+          - link [ref=e150] [cursor=pointer]:
+            - /url: /
+            - img "到百度首页" [ref=e151]
+          - generic [ref=e154]:
+            - textbox [ref=e156]: 深圳天气
+            - generic [ref=e158]:
+              - generic [ref=e159]:
+                - generic [ref=e160] [cursor=pointer]
+                - generic [ref=e165] [cursor=pointer]
+                - generic [ref=e176] [cursor=pointer]
+              - button "百度一下" [ref=e181] [cursor=pointer]
+    - generic [ref=e185]:
+      - generic [ref=e186]: 综合
+      - link "文心" [ref=e187] [cursor=pointer]:
+        - /url: https://chat.baidu.com/search?word=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&dyTabStr=MCwxMiwzLDEsMiwxMyw3LDYsNSw5&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22search_a_tab%22%2C%22sa%22%3A%22vs_tab%22%2C%22apagelid%22%3A%2214693820329279053431%22%2C%22ori_lid%22%3A%2214693820329279053431%22%7D&unit_tab_style=1
+      - link "图片" [ref=e188] [cursor=pointer]:
+        - /url: http://image.baidu.com/i?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&lid=cbeaefbd00175e77&dyTabStr=MCwxMiwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&unit_tab_style=1
+      - link "资讯" [ref=e189] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?rtt=1&bsst=1&cl=2&tn=news&ie=utf-8&word=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&unit_tab_style=1
+      - link "视频" [ref=e190] [cursor=pointer]:
+        - /url: /sf/vsearch?pd=video&tn=vsearch&lid=cbeaefbd00175e77&ie=utf-8&unit_tab_style=1&wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_spt=7&rsv_bp=1&f=8&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0
+      - link "笔记" [ref=e191] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?pd=note&rpf=pc&dyTabStr=MCwxMiwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&unit_tab_style=1
+      - link "地图" [ref=e192] [cursor=pointer]:
+        - /url: https://map.baidu.com/?newmap=1&ie=utf-8&from=pstab&s=s%26wd%3D%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94
+      - link "贴吧" [ref=e193] [cursor=pointer]:
+        - /url: http://tieba.baidu.com/f?fr=wwwt&ie=utf-8&dyTabStr=MCwxMiwzLDEsMiwxMyw3LDYsNSw5&kw=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94
+      - link "文库" [ref=e194] [cursor=pointer]:
+        - /url: http://wenku.baidu.com/search?lm=0&od=0&ie=utf-8&dyTabStr=MCwxMiwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94
+      - link "更多" [ref=e195] [cursor=pointer]:
+        - /url: http://www.baidu.com/more/
+      - generic [ref=e196] [cursor=pointer]: 搜索工具
+    - generic [ref=e197]:
+      - generic [ref=e198]:
+        - table [ref=e200]:
+          - rowgroup [ref=e201]:
+            - row [ref=e202]:
+              - cell "   换一换 热搜榜 财经榜 民生榜  习近平主持党外人士座谈会 1 司机高速路上开智驾睡觉冲进施工区 热 2 试飞员牺牲前说再做一遍一二三 新 3 多地迎“雪假” 学生怎么过 4 梁杰财案两名嫌疑人被控谋杀罪 5 直击中国航展 新 6 特斯拉市值一夜蒸发1.1万亿元 7 3.8万余份孕妇血样被非法走私出境 8 甲亢哥路边吃鸡柳好吃到尖叫爆鸣 9 桂D7B755隧道教科书式救援 10 张震岳方回应低俗言论 11 国家数据集团发布严正声明 12 中方强烈谴责巴基斯坦恐袭事件 13 美股开启23小时交易 如何影响A股 14 中央定调2027年经济 释放重要信号 热 15 英伟达、微软、OpenAI宣布结盟 新" [ref=e203]:
+                - generic [ref=e208]:
+                  - generic "百度热搜" [ref=e209]:
+                    - link " " [ref=e210] [cursor=pointer]:
+                      - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_a_right&source=r_bangdan_searcha
+                      - generic [ref=e211]: 
+                      - generic [ref=e212]: 
+                    - link " 换一换" [ref=e214] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                      - generic [ref=e215]: 
+                      - text: 换一换
+                  - generic [ref=e216]:
+                    - generic [ref=e217] [cursor=pointer]: 热搜榜
+                    - generic [ref=e218] [cursor=pointer]: 财经榜
+                    - generic [ref=e219] [cursor=pointer]: 民生榜
+                  - generic [ref=e221]:
+                    - generic [ref=e223]:
+                      - generic [ref=e224]: 
+                      - link "习近平主持党外人士座谈会" [ref=e226] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%85%9A%E5%A4%96%E4%BA%BA%E5%A3%AB%E5%BA%A7%E8%B0%88%E4%BC%9A&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_1&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e228]:
+                      - generic [ref=e229]: "1"
+                      - link "司机高速路上开智驾睡觉冲进施工区" [ref=e230] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_2&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e231]: 热
+                    - generic [ref=e233]:
+                      - generic [ref=e234]: "2"
+                      - link "试飞员牺牲前说再做一遍一二三" [ref=e235] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_3&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e236]: 新
+                    - generic [ref=e238]:
+                      - generic [ref=e239]: "3"
+                      - link "多地迎“雪假” 学生怎么过" [ref=e240] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_4&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e242]:
+                      - generic [ref=e243]: "4"
+                      - link "梁杰财案两名嫌疑人被控谋杀罪" [ref=e244] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%A4%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA%E8%A2%AB%E6%8E%A7%E8%B0%8B%E6%9D%80%E7%BD%AA&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_5&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e246]:
+                      - generic [ref=e247]: "5"
+                      - link "直击中国航展" [ref=e248] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E7%9B%B4%E5%87%BB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_6&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e249]: 新
+                    - generic [ref=e251]:
+                      - generic [ref=e252]: "6"
+                      - link "特斯拉市值一夜蒸发1.1万亿元" [ref=e253] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_7&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e255]:
+                      - generic [ref=e256]: "7"
+                      - link "3.8万余份孕妇血样被非法走私出境" [ref=e257] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_8&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e259]:
+                      - generic [ref=e260]: "8"
+                      - link "甲亢哥路边吃鸡柳好吃到尖叫爆鸣" [ref=e261] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B7%AF%E8%BE%B9%E5%90%83%E9%B8%A1%E6%9F%B3%E5%A5%BD%E5%90%83%E5%88%B0%E5%B0%96%E5%8F%AB%E7%88%86%E9%B8%A3&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_9&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e263]:
+                      - generic [ref=e264]: "9"
+                      - link "桂D7B755隧道教科书式救援" [ref=e265] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_10&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e267]:
+                      - generic [ref=e268]: "10"
+                      - link "张震岳方回应低俗言论" [ref=e269] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E5%BC%A0%E9%9C%87%E5%B2%B3%E6%96%B9%E5%9B%9E%E5%BA%94%E4%BD%8E%E4%BF%97%E8%A8%80%E8%AE%BA&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_11&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e271]:
+                      - generic [ref=e272]: "11"
+                      - link "国家数据集团发布严正声明" [ref=e273] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E9%9B%86%E5%9B%A2%E5%8F%91%E5%B8%83%E4%B8%A5%E6%AD%A3%E5%A3%B0%E6%98%8E&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=a55fBZCoh3uq%2B%2FHzmMxtSvJiLCkfmVl0etVeYwrZ0Q0rM2hUdkBA8qhMOQU&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_12&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e275]:
+                      - generic [ref=e276]: "12"
+                      - link "中方强烈谴责巴基斯坦恐袭事件" [ref=e277] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=780bN8dX107qjM8AUG75cfRAdD0VXvfD0VcwHyb9EYIlZYf0GQG3NsG%2B6X0&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_13&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e279]:
+                      - generic [ref=e280]: "13"
+                      - link "美股开启23小时交易 如何影响A股" [ref=e281] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E7%BE%8E%E8%82%A1%E5%BC%80%E5%90%AF23%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93%20%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8DA%E8%82%A1&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=780bN8dX107qjM8AUG75cfRAdD0VXvfD0VcwHyb9EYIlZYf0GQG3NsG%2B6X0&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_14&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=e283]:
+                      - generic [ref=e284]: "14"
+                      - link "中央定调2027年经济 释放重要信号" [ref=e285] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E%20%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=780bN8dX107qjM8AUG75cfRAdD0VXvfD0VcwHyb9EYIlZYf0GQG3NsG%2B6X0&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_1_15_15&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e286]: 热
+                    - generic [ref=e288]:
+                      - generic [ref=e289]: "15"
+                      - link "英伟达、微软、OpenAI宣布结盟" [ref=e290] [cursor=pointer]:
+                        - /url: /s?rsv_idx=1&wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%81%E5%BE%AE%E8%BD%AF%E3%80%81OpenAI%E5%AE%A3%E5%B8%83%E7%BB%93%E7%9B%9F&fenlei=256&usm=2&ie=utf-8&rsv_pq=cbeaefbd00175e77&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&rsv_t=780bN8dX107qjM8AUG75cfRAdD0VXvfD0VcwHyb9EYIlZYf0GQG3NsG%2B6X0&rqid=cbeaefbd00175e77&rsf=62af5688582006429d95cd78b673abd9_16_30_16&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e291]: 新
+        - generic [ref=e292]:
+          - generic [ref=e297]:
+            - generic [ref=e298]:
+              - generic [ref=e303] [cursor=pointer]
+              - generic [ref=e306]:
+                - generic [ref=e307]:
+                  - generic [ref=e309] [cursor=pointer]:
+                    - text: 深圳
+                    - generic [ref=e310]: 
+                  - generic [ref=e311]: 09:45更新
+                - generic [ref=e312]:
+                  - generic [ref=e313]: 24°
+                  - generic [ref=e314]:
+                    - generic [ref=e315]:
+                      - generic [ref=e316]: 24~28°C
+                      - generic [ref=e317]: 多云
+                      - generic [ref=e318]: 11 优
+                    - generic [ref=e319]:
+                      - generic [ref=e320]: 体感27°
+                      - generic [ref=e323]: 东风2级
+                - generic [ref=e325]:
+                  - generic [ref=e326]:
+                    - generic [ref=e327]: 关闭
+                    - generic [ref=e328]: 
+                  - generic [ref=e329]:
+                    - generic [ref=e330]: 
+                    - generic [ref=e331]: 降雨提醒
+                  - generic [ref=e332]:
+                    - generic [ref=e333]: 今日白天大概率有雷阵雨，出门记得带伞，小心路滑。
+                    - generic [ref=e335]: 有用
+                - generic [ref=e338]:
+                  - generic [ref=e339]:
+                    - generic [ref=e340]: 气温
+                    - generic [ref=e342]: 风力
+                    - generic [ref=e344]: 降水量
+                    - generic [ref=e346]: 紫外线
+                  - generic [ref=e349]:
+                    - generic [ref=e353]:
+                      - generic [ref=e354]:
+                        - generic [ref=e355]: 现在
+                        - generic [ref=e357]: 10:00
+                        - generic [ref=e359]: 11:00
+                        - generic [ref=e361]: 12:00
+                        - generic [ref=e363]: 13:00
+                        - generic [ref=e365]: 14:00
+                        - generic [ref=e367]: 15:00
+                        - generic [ref=e369]: 16:00
+                        - generic [ref=e371]: 17:00
+                        - generic [ref=e373]: 18:00
+                        - generic [ref=e375]: 19:00
+                        - generic [ref=e377]: 20:00
+                        - generic [ref=e379]: 21:00
+                        - generic [ref=e381]: 22:00
+                        - generic [ref=e383]: 23:00
+                        - generic [ref=e385]: 12/09
+                        - generic [ref=e387]: 01:00
+                        - generic [ref=e389]: 02:00
+                        - generic [ref=e391]: 03:00
+                        - generic [ref=e393]: 04:00
+                        - generic [ref=e395]: 05:00
+                        - generic [ref=e397]: 06:00
+                        - generic [ref=e399]: 07:00
+                        - generic [ref=e401]: 08:00
+                        - generic [ref=e403]: 09:00
+                        - generic [ref=e405]: 10:00
+                        - generic [ref=e407]: 11:00
+                        - generic [ref=e409]: 12:00
+                        - generic [ref=e411]: 13:00
+                        - generic [ref=e413]: 14:00
+                        - generic [ref=e415]: 15:00
+                        - generic [ref=e417]: 16:00
+                        - generic [ref=e419]: 17:00
+                        - generic [ref=e421]: 18:00
+                        - generic [ref=e423]: 19:00
+                        - generic [ref=e425]: 20:00
+                        - generic [ref=e427]: 21:00
+                        - generic [ref=e429]: 22:00
+                        - generic [ref=e431]: 23:00
+                        - generic [ref=e433]: 12/10
+                        - generic [ref=e435]: 01:00
+                        - generic [ref=e437]: 02:00
+                        - generic [ref=e439]: 03:00
+                        - generic [ref=e441]: 04:00
+                        - generic [ref=e443]: 05:00
+                        - generic [ref=e445]: 06:00
+                        - generic [ref=e447]: 07:00
+                        - generic [ref=e449]: 08:00
+                      - generic [ref=e453]:
+                        - generic [ref=e454]:
+                          - generic [ref=e457]: 优
+                          - generic [ref=e460]:
+                            - generic [ref=e461]: °
+                            - generic [ref=e462]: 24°
+                        - generic [ref=e463]:
+                          - generic [ref=e464]: 90%
+                          - generic [ref=e467]: 优
+                          - generic [ref=e470]:
+                            - generic [ref=e471]: °
+                            - generic [ref=e472]: 27°
+                        - generic [ref=e473]:
+                          - generic [ref=e474]: 90%
+                          - generic [ref=e477]: 优
+                          - generic [ref=e480]:
+                            - generic [ref=e481]: °
+                            - generic [ref=e482]: 27°
+                        - generic [ref=e483]:
+                          - generic [ref=e484]: 90%
+                          - generic [ref=e487]: 优
+                          - generic [ref=e490]:
+                            - generic [ref=e491]: °
+                            - generic [ref=e492]: 27°
+                        - generic [ref=e493]:
+                          - generic [ref=e494]: 90%
+                          - generic [ref=e497]: 优
+                          - generic [ref=e500]:
+                            - generic [ref=e501]: °
+                            - generic [ref=e502]: 27°
+                        - generic [ref=e503]:
+                          - generic [ref=e504]: 90%
+                          - generic [ref=e507]: 优
+                          - generic [ref=e510]:
+                            - generic [ref=e511]: °
+                            - generic [ref=e512]: 28°
+                        - generic [ref=e513]:
+                          - generic [ref=e514]: 90%
+                          - generic [ref=e517]: 优
+                          - generic [ref=e520]:
+                            - generic [ref=e521]: °
+                            - generic [ref=e522]: 28°
+                        - generic [ref=e523]:
+                          - generic [ref=e524]: 90%
+                          - generic [ref=e527]: 优
+                          - generic [ref=e530]:
+                            - generic [ref=e531]: °
+                            - generic [ref=e532]: 28°
+                        - generic [ref=e533]:
+                          - generic [ref=e534]: 90%
+                          - generic [ref=e537]: 优
+                          - generic [ref=e540]:
+                            - generic [ref=e541]: °
+                            - generic [ref=e542]: 28°
+                        - generic [ref=e543]:
+                          - generic [ref=e546]: 优
+                          - generic [ref=e549]:
+                            - generic [ref=e550]: °
+                            - generic [ref=e551]: 27°
+                        - generic [ref=e552]:
+                          - generic [ref=e555]: 优
+                          - generic [ref=e558]:
+                            - generic [ref=e559]: °
+                            - generic [ref=e560]: 27°
+                        - generic [ref=e561]:
+                          - generic [ref=e564]: 优
+                          - generic [ref=e567]:
+                            - generic [ref=e568]: °
+                            - generic [ref=e569]: 27°
+                        - generic [ref=e570]:
+                          - generic [ref=e573]: 优
+                          - generic [ref=e576]:
+                            - generic [ref=e577]: °
+                            - generic [ref=e578]: 27°
+                        - generic [ref=e579]:
+                          - generic [ref=e582]: 优
+                          - generic [ref=e585]:
+                            - generic [ref=e586]: °
+                            - generic [ref=e587]: 27°
+                        - generic [ref=e588]:
+                          - generic [ref=e591]: 优
+                          - generic [ref=e594]:
+                            - generic [ref=e595]: °
+                            - generic [ref=e596]: 27°
+                        - generic [ref=e597]:
+                          - generic [ref=e600]: 优
+                          - generic [ref=e603]:
+                            - generic [ref=e604]: °
+                            - generic [ref=e605]: 25°
+                        - generic [ref=e606]:
+                          - generic [ref=e607]: 60%
+                          - generic [ref=e610]: 优
+                          - generic [ref=e613]:
+                            - generic [ref=e614]: °
+                            - generic [ref=e615]: 24°
+                        - generic [ref=e616]:
+                          - generic [ref=e617]: 70%
+                          - generic [ref=e620]: 优
+                          - generic [ref=e623]:
+                            - generic [ref=e624]: °
+                            - generic [ref=e625]: 24°
+                        - generic [ref=e626]:
+                          - generic [ref=e627]: 60%
+                          - generic [ref=e630]: 优
+                          - generic [ref=e633]:
+                            - generic [ref=e634]: °
+                            - generic [ref=e635]: 24°
+                        - generic [ref=e636]:
+                          - generic [ref=e637]: 70%
+                          - generic [ref=e640]: 优
+                          - generic [ref=e643]:
+                            - generic [ref=e644]: °
+                            - generic [ref=e645]: 24°
+                        - generic [ref=e646]:
+                          - generic [ref=e647]: 50%
+                          - generic [ref=e650]: 优
+                          - generic [ref=e653]:
+                            - generic [ref=e654]: °
+                            - generic [ref=e655]: 24°
+                        - generic [ref=e656]:
+                          - generic [ref=e657]: 90%
+                          - generic [ref=e660]: 优
+                          - generic [ref=e663]:
+                            - generic [ref=e664]: °
+                            - generic [ref=e665]: 24°
+                        - generic [ref=e666]:
+                          - generic [ref=e667]: 90%
+                          - generic [ref=e670]: 优
+                          - generic [ref=e673]:
+                            - generic [ref=e674]: °
+                            - generic [ref=e675]: 24°
+                        - generic [ref=e676]:
+                          - generic [ref=e677]: 90%
+                          - generic [ref=e680]: 优
+                          - generic [ref=e683]:
+                            - generic [ref=e684]: °
+                            - generic [ref=e685]: 16°
+                        - generic [ref=e686]:
+                          - generic [ref=e687]: 90%
+                          - generic [ref=e690]: 优
+                          - generic [ref=e693]:
+                            - generic [ref=e694]: °
+                            - generic [ref=e695]: 17°
+                        - generic [ref=e696]:
+                          - generic [ref=e697]: 90%
+                          - generic [ref=e700]: 优
+                          - generic [ref=e703]:
+                            - generic [ref=e704]: °
+                            - generic [ref=e705]: 18°
+                        - generic [ref=e706]:
+                          - generic [ref=e707]: 90%
+                          - generic [ref=e710]: 优
+                          - generic [ref=e713]:
+                            - generic [ref=e714]: °
+                            - generic [ref=e715]: 19°
+                        - generic [ref=e716]:
+                          - generic [ref=e717]: 90%
+                          - generic [ref=e720]: 优
+                          - generic [ref=e723]:
+                            - generic [ref=e724]: °
+                            - generic [ref=e725]: 21°
+                        - generic [ref=e726]:
+                          - generic [ref=e727]: 90%
+                          - generic [ref=e730]: 优
+                          - generic [ref=e733]:
+                            - generic [ref=e734]: °
+                            - generic [ref=e735]: 25°
+                        - generic [ref=e736]:
+                          - generic [ref=e737]: 90%
+                          - generic [ref=e740]: 优
+                          - generic [ref=e743]:
+                            - generic [ref=e744]: °
+                            - generic [ref=e745]: 25°
+                        - generic [ref=e746]:
+                          - generic [ref=e747]: 70%
+                          - generic [ref=e750]: 优
+                          - generic [ref=e753]:
+                            - generic [ref=e754]: °
+                            - generic [ref=e755]: 25°
+                        - generic [ref=e756]:
+                          - generic [ref=e757]: 80%
+                          - generic [ref=e760]: 优
+                          - generic [ref=e763]:
+                            - generic [ref=e764]: °
+                            - generic [ref=e765]: 24°
+                        - generic [ref=e766]:
+                          - generic [ref=e767]: 50%
+                          - generic [ref=e770]: 优
+                          - generic [ref=e773]:
+                            - generic [ref=e774]: °
+                            - generic [ref=e775]: 23°
+                        - generic [ref=e776]:
+                          - generic [ref=e777]: 70%
+                          - generic [ref=e780]: 优
+                          - generic [ref=e783]:
+                            - generic [ref=e784]: °
+                            - generic [ref=e785]: 22°
+                        - generic [ref=e786]:
+                          - generic [ref=e789]: 优
+                          - generic [ref=e792]:
+                            - generic [ref=e793]: °
+                            - generic [ref=e794]: 22°
+                        - generic [ref=e795]:
+                          - generic [ref=e798]: 优
+                          - generic [ref=e801]:
+                            - generic [ref=e802]: °
+                            - generic [ref=e803]: 21°
+                        - generic [ref=e804]:
+                          - generic [ref=e807]: 优
+                          - generic [ref=e810]:
+                            - generic [ref=e811]: °
+                            - generic [ref=e812]: 20°
+                        - generic [ref=e813]:
+                          - generic [ref=e816]: 优
+                          - generic [ref=e819]:
+                            - generic [ref=e820]: °
+                            - generic [ref=e821]: 19°
+                        - generic [ref=e822]:
+                          - generic [ref=e825]: 优
+                          - generic [ref=e828]:
+                            - generic [ref=e829]: °
+                            - generic [ref=e830]: 19°
+                        - generic [ref=e831]:
+                          - generic [ref=e832]: 60%
+                          - generic [ref=e835]: 优
+                          - generic [ref=e838]:
+                            - generic [ref=e839]: °
+                            - generic [ref=e840]: 18°
+                        - generic [ref=e841]:
+                          - generic [ref=e842]: 60%
+                          - generic [ref=e845]: 优
+                          - generic [ref=e848]:
+                            - generic [ref=e849]: °
+                            - generic [ref=e850]: 17°
+                        - generic [ref=e851]:
+                          - generic [ref=e852]: 74%
+                          - generic [ref=e855]: 优
+                          - generic [ref=e858]:
+                            - generic [ref=e859]: °
+                            - generic [ref=e860]: 16°
+                        - generic [ref=e861]:
+                          - generic [ref=e862]: 90%
+                          - generic [ref=e865]: 优
+                          - generic [ref=e868]:
+                            - generic [ref=e869]: °
+                            - generic [ref=e870]: 16°
+                        - generic [ref=e871]:
+                          - generic [ref=e872]: 90%
+                          - generic [ref=e875]: 优
+                          - generic [ref=e878]:
+                            - generic [ref=e879]: °
+                            - generic [ref=e880]: 16°
+                        - generic [ref=e881]:
+                          - generic [ref=e882]: 60%
+                          - generic [ref=e885]: 优
+                          - generic [ref=e888]:
+                            - generic [ref=e889]: °
+                            - generic [ref=e890]: 16°
+                        - generic [ref=e891]:
+                          - generic [ref=e892]: 85%
+                          - generic [ref=e895]: 优
+                          - generic [ref=e898]:
+                            - generic [ref=e899]: °
+                            - generic [ref=e900]: 16°
+                        - generic [ref=e901]:
+                          - generic [ref=e902]: 90%
+                          - generic [ref=e905]: 优
+                          - generic [ref=e908]:
+                            - generic [ref=e909]: °
+                            - generic [ref=e910]: 16°
+                        - generic [ref=e911]:
+                          - generic [ref=e912]: 60%
+                          - generic [ref=e915]: 优
+                          - generic [ref=e918]:
+                            - generic [ref=e919]: °
+                            - generic [ref=e920]: 16°
+                    - generic: 
+            - generic [ref=e979]:
+              - generic [ref=e980]:
+                - generic [ref=e981]: 15天预报
+                - generic [ref=e983]:
+                  - generic [ref=e984] [cursor=pointer]: 趋势
+                  - generic [ref=e985] [cursor=pointer]: 列表
+              - generic [ref=e987]:
+                - generic [ref=e988]:
+                  - generic [ref=e992]:
+                    - generic [ref=e995] [cursor=pointer]:
+                      - generic [ref=e997]: 昨天
+                      - generic [ref=e999]: 12/07
+                      - generic [ref=e1004]:
+                        - paragraph
+                      - generic [ref=e1006]:
+                        - generic [ref=e1007]: 东南风
+                        - generic [ref=e1009]: 2级
+                      - generic [ref=e1011]: 优
+                    - generic [ref=e1016] [cursor=pointer]:
+                      - generic [ref=e1021]: 今天
+                      - generic [ref=e1023]: 12/08
+                      - paragraph [ref=e1027]: 90%
+                      - paragraph [ref=e1031]: 80%
+                      - generic [ref=e1032]:
+                        - generic [ref=e1033]: 东南风
+                        - generic [ref=e1035]: 2级
+                      - generic [ref=e1037]: 优
+                    - generic [ref=e1042] [cursor=pointer]:
+                      - generic [ref=e1044]: 明天
+                      - generic [ref=e1046]: 12/09
+                      - paragraph [ref=e1050]: 90%
+                      - paragraph [ref=e1054]: 70%
+                      - generic [ref=e1055]:
+                        - generic [ref=e1056]: 东风
+                        - generic [ref=e1058]: 1级
+                      - generic [ref=e1060]: 优
+                    - generic [ref=e1065] [cursor=pointer]:
+                      - generic [ref=e1067]: 周四
+                      - generic [ref=e1069]: 12/10
+                      - paragraph [ref=e1073]: 90%
+                      - paragraph [ref=e1077]: 70%
+                      - generic [ref=e1078]:
+                        - generic [ref=e1079]: 东北风
+                        - generic [ref=e1081]: 2级
+                      - generic [ref=e1083]: 优
+                    - generic [ref=e1088] [cursor=pointer]:
+                      - generic [ref=e1090]: 周五
+                      - generic [ref=e1092]: 12/11
+                      - paragraph [ref=e1096]: 90%
+                      - paragraph [ref=e1100]: 60%
+                      - generic [ref=e1101]:
+                        - generic [ref=e1102]: 东北风
+                        - generic [ref=e1104]: 2级
+                      - generic [ref=e1106]: 优
+                    - generic [ref=e1111] [cursor=pointer]:
+                      - generic [ref=e1113]: 周六
+                      - generic [ref=e1115]: 12/12
+                      - paragraph [ref=e1119]: 90%
+                      - paragraph [ref=e1123]: 60%
+                      - generic [ref=e1124]:
+                        - generic [ref=e1125]: 东北风
+                        - generic [ref=e1127]: 2级
+                      - generic [ref=e1129]: 优
+                    - generic [ref=e1134] [cursor=pointer]:
+                      - generic [ref=e1136]: 周日
+                      - generic [ref=e1138]: 12/13
+                      - paragraph [ref=e1142]: 60%
+                      - paragraph [ref=e1146]: 70%
+                      - generic [ref=e1147]:
+                        - generic [ref=e1148]: 东北风
+                        - generic [ref=e1150]: 2级
+                      - generic [ref=e1152]: 优
+                    - generic [ref=e1157] [cursor=pointer]:
+                      - generic [ref=e1159]: 周一
+                      - generic [ref=e1161]: 12/14
+                      - paragraph [ref=e1165]: 90%
+                      - generic [ref=e1167]:
+                        - paragraph
+                      - generic [ref=e1169]:
+                        - generic [ref=e1170]: 东北风
+                        - generic [ref=e1172]: 2级
+                      - generic [ref=e1174]: 优
+                    - generic [ref=e1179] [cursor=pointer]:
+                      - generic [ref=e1181]: 周二
+                      - generic [ref=e1183]: 12/15
+                      - generic [ref=e1188]:
+                        - paragraph
+                      - generic [ref=e1190]:
+                        - generic [ref=e1191]: 东北风
+                        - generic [ref=e1193]: 2级
+                    - generic [ref=e1197] [cursor=pointer]:
+                      - generic [ref=e1199]: 周三
+                      - generic [ref=e1201]: 12/16
+                      - generic [ref=e1206]:
+                        - paragraph
+                      - generic [ref=e1208]:
+                        - generic [ref=e1209]: 东北风
+                        - generic [ref=e1211]: 2级
+                    - generic [ref=e1215] [cursor=pointer]:
+                      - generic [ref=e1217]: 周四
+                      - generic [ref=e1219]: 12/17
+                      - generic [ref=e1224]:
+                        - paragraph
+                      - generic [ref=e1226]:
+                        - generic [ref=e1227]: 东北风
+                        - generic [ref=e1229]: 2级
+                    - generic [ref=e1233] [cursor=pointer]:
+                      - generic [ref=e1235]: 周五
+                      - generic [ref=e1237]: 12/18
+                      - generic [ref=e1242]:
+                        - paragraph
+                      - generic [ref=e1244]:
+                        - generic [ref=e1245]: 东北风
+                        - generic [ref=e1247]: 2级
+                    - generic [ref=e1251] [cursor=pointer]:
+                      - generic [ref=e1253]: 周六
+                      - generic [ref=e1255]: 12/19
+                      - paragraph [ref=e1259]: 90%
+                      - paragraph [ref=e1263]: 80%
+                      - generic [ref=e1264]:
+                        - generic [ref=e1265]: 东北风
+                        - generic [ref=e1267]: 2级
+                    - generic [ref=e1271] [cursor=pointer]:
+                      - generic [ref=e1273]: 周日
+                      - generic [ref=e1275]: 12/20
+                      - paragraph [ref=e1279]: 80%
+                      - paragraph [ref=e1283]: 90%
+                      - generic [ref=e1284]:
+                        - generic [ref=e1285]: 东北风
+                        - generic [ref=e1287]: 2级
+                    - generic [ref=e1291] [cursor=pointer]:
+                      - generic [ref=e1293]: 周一
+                      - generic [ref=e1295]: 12/21
+                      - generic [ref=e1300]:
+                        - paragraph
+                      - generic [ref=e1302]:
+                        - generic [ref=e1303]: 东北风
+                        - generic [ref=e1305]: 2级
+                    - generic [ref=e1309] [cursor=pointer]:
+                      - generic [ref=e1311]: 周二
+                      - generic [ref=e1313]: 12/22
+                      - generic [ref=e1318]:
+                        - paragraph
+                      - generic [ref=e1320]:
+                        - generic [ref=e1321]: 东北风
+                        - generic [ref=e1323]: 2级
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 28°
+                          - generic:
+                            - generic: °
+                            - generic: 24°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 28°
+                          - generic:
+                            - generic: °
+                            - generic: 24°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 25°
+                          - generic:
+                            - generic: °
+                            - generic: 16°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 18°
+                          - generic:
+                            - generic: °
+                            - generic: 15°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 20°
+                          - generic:
+                            - generic: °
+                            - generic: 15°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 23°
+                          - generic:
+                            - generic: °
+                            - generic: 18°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 24°
+                          - generic:
+                            - generic: °
+                            - generic: 16°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 23°
+                          - generic:
+                            - generic: °
+                            - generic: 16°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 20°
+                          - generic:
+                            - generic: °
+                            - generic: 15°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 20°
+                          - generic:
+                            - generic: °
+                            - generic: 16°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 21°
+                          - generic:
+                            - generic: °
+                            - generic: 13°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 20°
+                          - generic:
+                            - generic: °
+                            - generic: 14°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 22°
+                          - generic:
+                            - generic: °
+                            - generic: 18°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 24°
+                          - generic:
+                            - generic: °
+                            - generic: 19°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 25°
+                          - generic:
+                            - generic: °
+                            - generic: 20°
+                        - generic:
+                          - generic:
+                            - generic: °
+                            - generic: 25°
+                          - generic:
+                            - generic: °
+                            - generic: 20°
+                  - generic: 
+                - generic [ref=e1330]:
+                  - generic [ref=e1331]: 中雨转雷阵雨
+                  - generic [ref=e1332]: 中雨转雷阵雨24~28°C
+                  - generic [ref=e1336]:
+                    - generic [ref=e1338]:
+                      - generic [ref=e1339]:
+                        - generic [ref=e1340]: 湿度
+                        - generic [ref=e1342]: 93%
+                      - generic [ref=e1344]:
+                        - generic [ref=e1345]: 紫外线
+                        - generic [ref=e1347]: 最弱
+                      - generic [ref=e1349]:
+                        - generic [ref=e1350]: 日出
+                        - generic [ref=e1352]: 06:52
+                      - generic [ref=e1354]:
+                        - generic [ref=e1355]: 日落
+                        - generic [ref=e1357]: 17:39
+                      - generic [ref=e1359]:
+                        - generic [ref=e1360]: 气压
+                        - generic [ref=e1362]: 1006hPa
+                      - generic [ref=e1364]:
+                        - generic [ref=e1365]: 风力风向
+                        - generic [ref=e1367]: 东南风2级
+                    - generic: 
+                - link "查看40天预报" [ref=e1372] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=LmOvzKvU1mAeJox0Tcb9QTjD9mtmPEZ475PSRT-ZlRCuU2nYZu40XWBOYETg0sm7y1uYDBR4XAFHu7_wNFTssRvRLurNjWrhGXNoBzRQzlR7ML-17UpYsTEuDVrR10XS7MK7gIpQjZQVOnUvrlj1J_9gv2cLtLohYfOfzlOdX_5yBACKrenpR2kBXYpwLhtgjZ6K6GVbP3V4cBwDYojGPK
+                  - text: 查看40天预报
+                  - generic [ref=e1373]: 
+            - generic [ref=e1378]:
+              - heading "生活服务" [level=3] [ref=e1379]
+              - generic [ref=e1382]:
+                - generic [ref=e1383]:
+                  - generic [ref=e1386] [cursor=pointer]:
+                    - generic [ref=e1389]: 外套类
+                    - generic [ref=e1391]: 穿衣
+                  - generic [ref=e1395] [cursor=pointer]:
+                    - generic [ref=e1398]: 不适宜
+                    - generic [ref=e1400]: 运动
+                  - generic [ref=e1404] [cursor=pointer]:
+                    - generic [ref=e1407]: 最弱
+                    - generic [ref=e1409]: 紫外线
+                  - generic [ref=e1413] [cursor=pointer]:
+                    - generic [ref=e1416]: 较不宜
+                    - generic [ref=e1418]: 旅游
+                  - generic [ref=e1422] [cursor=pointer]:
+                    - generic [ref=e1425]: 控油
+                    - generic [ref=e1427]: 化妆
+                - generic [ref=e1429]:
+                  - generic [ref=e1432] [cursor=pointer]:
+                    - generic [ref=e1435]: 比较适宜
+                    - generic [ref=e1437]: 钓鱼
+                  - generic [ref=e1441] [cursor=pointer]:
+                    - generic [ref=e1444]: 极易发
+                    - generic [ref=e1446]: 感冒
+                  - generic [ref=e1450] [cursor=pointer]:
+                    - generic [ref=e1453]: 较不适宜
+                    - generic [ref=e1455]: 洗车
+                  - generic [ref=e1459] [cursor=pointer]:
+                    - generic [ref=e1462]: 今日宜忌
+                    - generic [ref=e1464]: 万年历
+                  - generic [ref=e1468] [cursor=pointer]:
+                    - generic [ref=e1471]: 今日运势
+                    - generic [ref=e1473]: 星座
+                - generic [ref=e1478] [cursor=pointer]:
+                  - generic [ref=e1481]: 年运信息
+                  - generic [ref=e1483]: 生肖
+          - generic [ref=e1488]:
+            - generic [ref=e1490]:
+              - heading [level=3] [ref=e1491]:
+                - link [ref=e1492] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=9n5nDq4hOpSFe6epAzD5ISLlnsGo_X5wL6peG6nioc74_mMfqs-wTzbkb7cq-eu7xfURDJHElB4AFwuame34K_
+                  - generic [ref=e1494]:
+                    - text: 【
+                    - emphasis [ref=e1495]: 深圳天气
+                    - text: 预报15天_深圳天气预报15天查询】-中国天气网
+              - link [ref=e1496] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=9n5nDq4hOpSFe6epAzD5ISLlnsGo_X5wL6peG6nioc74_mMfqs-wTzbkb7cq-eu7xfURDJHElB4AFwuame34K_
+            - generic [ref=e1502] [cursor=pointer]:
+              - emphasis [ref=e1503]: 深圳天气
+              - text: 预报,及时准确发布中央气象台天气信息,便捷查询深圳今日天气,深圳周末天气,深圳一周天气预报,深圳蓝天预报,深圳天气预报,深圳40日天气预报,还提供深圳的生活指数、健康指数、交通指数、旅游指数,及时发布深圳气象预警信号、各类气象资讯。
+            - link "天气网" [ref=e1508] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=9n5nDq4hOpSFe6epAzD5ISLlnsGo_X5wL6peG6nioc74_mMfqs-wTzbkb7cq-eu7xfURDJHElB4AFwuame34K_
+              - generic [ref=e1511]: 
+          - generic [ref=e1515]:
+            - generic [ref=e1517]:
+              - heading [level=3] [ref=e1518]:
+                - link [ref=e1519] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=afEQjgFd4C4z4pe-meb5HL6q6S0sxFsWqBsIAabLJuTaXqqyzeL8Gl2SJTQ3QCof
+                  - generic [ref=e1521]:
+                    - emphasis [ref=e1522]: 深圳市
+                    - text: 气象局(台)
+              - link [ref=e1523] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=afEQjgFd4C4z4pe-meb5HL6q6S0sxFsWqBsIAabLJuTaXqqyzeL8Gl2SJTQ3QCof
+            - generic [ref=e1524]:
+              - link [ref=e1526] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=afEQjgFd4C4z4pe-meb5HL6q6S0sxFsWqBsIAabLJuTaXqqyzeL8Gl2SJTQ3QCof
+              - generic [ref=e1531]:
+                - generic [ref=e1538] [cursor=pointer]:
+                  - emphasis [ref=e1539]: 深圳市
+                  - text: 气象局门户网站为您提供权威、及时、准确的
+                  - emphasis [ref=e1540]: 深圳天气
+                  - text: 预警、天气预报、天气实况、台风...
+                - link "头像 深圳市气象局" [ref=e1545] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=afEQjgFd4C4z4pe-meb5HL6q6S0sxFsWqBsIAabLJuTaXqqyzeL8Gl2SJTQ3QCof
+                  - img "头像" [ref=e1548]
+                  - generic [ref=e1549]: 深圳市气象局
+                  - generic [ref=e1551]: 
+          - generic [ref=e1555]:
+            - heading [level=3] [ref=e1556]:
+              - generic [ref=e1558]:
+                - emphasis [ref=e1559]: 深圳天气
+                - text: "- 百家号"
+            - link "头像  深圳天气 3.1万粉丝 中国天气网深圳天气官方发布账号 关注" [ref=e1561] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=8rOMZYKtZzru3S2TMJMS2LemlMgqEDRIOFp5IByq0203GbYrWdtj1noCUR3rpOZN8rjKerSg7Wt2WlEZFe3_p_
+              - generic [ref=e1562]:
+                - generic [ref=e1564]:
+                  - img "头像" [ref=e1566]
+                  - generic [ref=e1567]: 
+                - generic [ref=e1569]:
+                  - generic [ref=e1570]: 深圳天气
+                  - generic [ref=e1571]: 3.1万粉丝 中国天气网深圳天气官方发布账号
+                - button "关注" [ref=e1573]
+            - generic [ref=e1575]:
+              - link "「深圳」9/12，多云，26~32℃，北风1级，空气质量优 2025年9月12日 2条评论" [ref=e1576] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=GFanIv9_H0ptB5l9F8hRWHdzhvHWj5MQjuE8U0orQG4JNaCrkHJrKBtjWOGZn1NTD-bqF9JUFJ07vCvZAdXmcq
+                - generic [ref=e1580]:
+                  - generic [ref=e1581]: 「深圳」9/12，多云，26~32℃，北风1级，空气质量优
+                  - generic [ref=e1582]:
+                    - generic [ref=e1583]: 2025年9月12日
+                    - generic [ref=e1584]: 2条评论
+              - link "「深圳盐田」9/12，晴，26~34℃，北风1级，空气质量优 2025年9月12日" [ref=e1585] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=GFanIv9_H0ptB5l9F8hRWHdzhvHWj5MQjuE8U0orQG4JNaCrkHJrKBtjWOGZn1NTRS-BMRIWuOJXbIaYhKihrK
+                - generic [ref=e1589]:
+                  - generic [ref=e1590]: 「深圳盐田」9/12，晴，26~34℃，北风1级，空气质量优
+                  - generic [ref=e1591]: 2025年9月12日
+              - link "查看更多 " [ref=e1594] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=8rOMZYKtZzru3S2TMJMS2LemlMgqEDRIOFp5IByq0203GbYrWdtj1noCUR3rpOZN8rjKerSg7Wt2WlEZFe3_p_
+                - generic [ref=e1595]:
+                  - generic [ref=e1596]: 查看更多
+                  - generic [ref=e1597]: 
+            - generic [ref=e1601] [cursor=pointer]:
+              - generic [ref=e1602]: 百家号
+              - generic [ref=e1604]: 
+          - generic [ref=e1608]:
+            - generic [ref=e1610]:
+              - heading [level=3] [ref=e1611]:
+                - link [ref=e1612] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=GFanIv9_H0ptB5l9F8hRW4bZUvwNbJAzXE_wdWSwFtOO77zNXEIz7D3oDJakKy2dZrnEQeI0drgJcKgq14rWHK
+                  - generic [ref=e1614]:
+                    - text: 【
+                    - emphasis [ref=e1615]: 深圳天气
+                    - text: 预报】深圳天气预报一周_深圳天气预报7天、15天、40天天查询_中国天气网
+              - link:
+                - /url: http://www.baidu.com/link?url=GFanIv9_H0ptB5l9F8hRW4bZUvwNbJAzXE_wdWSwFtOO77zNXEIz7D3oDJakKy2dZrnEQeI0drgJcKgq14rWHK
+            - generic [ref=e1616]:
+              - link [ref=e1618] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=GFanIv9_H0ptB5l9F8hRW4bZUvwNbJAzXE_wdWSwFtOO77zNXEIz7D3oDJakKy2dZrnEQeI0drgJcKgq14rWHK
+              - generic [ref=e1623]:
+                - generic [ref=e1630] [cursor=pointer]:
+                  - emphasis [ref=e1631]: 深圳天气
+                  - text: 预报,及时准确发布中央气象台天气信息,便捷查询深圳今日天气,深圳周末天气,深圳一周...
+                - link "中国天气网" [ref=e1636] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=GFanIv9_H0ptB5l9F8hRW4bZUvwNbJAzXE_wdWSwFtOO77zNXEIz7D3oDJakKy2dZrnEQeI0drgJcKgq14rWHK
+                  - generic [ref=e1639]: 
+          - generic [ref=e1643]:
+            - generic [ref=e1645]:
+              - heading [level=3] [ref=e1646]:
+                - link [ref=e1647] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=afEQjgFd4C4z4pe-meb5HOQTWzOZSqB-TNa526Iw2w4FzMWRafCSOJNHGUDz8x9pjKgnpsDg94vHqY1uyTHUF_
+                  - generic [ref=e1649]:
+                    - text: 广东
+                    - emphasis [ref=e1650]: 深圳天气
+                    - text: ",深圳天气预报一周以及24小时实况查询 - 围观天气"
+              - link [ref=e1651] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=afEQjgFd4C4z4pe-meb5HOQTWzOZSqB-TNa526Iw2w4FzMWRafCSOJNHGUDz8x9pjKgnpsDg94vHqY1uyTHUF_
+            - generic [ref=e1656] [cursor=pointer]:
+              - text: 5天前
+              - generic [ref=e1657]:
+                - emphasis [ref=e1658]: 深圳
+                - text: 24小时
+                - emphasis [ref=e1659]: 天气
+                - text: 预报 04点阴23℃优 05点阴24℃优 06点阴24℃优 07点阴24℃优 08点阴24℃优 09点多云26℃优 10点多云27℃优 11点多云28℃优 12点多云28℃优 13点多云29℃优 14点阴29℃优 15点多云28℃优 16点多云28℃优 17点阴27℃优 ...
+            - link "围观天气" [ref=e1664] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=afEQjgFd4C4z4pe-meb5HOQTWzOZSqB-TNa526Iw2w4FzMWRafCSOJNHGUDz8x9pjKgnpsDg94vHqY1uyTHUF_
+              - generic [ref=e1667]: 
+          - generic [ref=e1671]:
+            - generic [ref=e1673]:
+              - heading [level=3] [ref=e1674]:
+                - link [ref=e1675] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=JeCmYcvlYlghEwmXnhTObNHpzYEVx7qDSXyx_lkz4Z3-5n4zIndaRBeYdUwG1L59
+                  - generic [ref=e1677]:
+                    - emphasis [ref=e1678]: 深圳市天气
+                    - text: 预报24小时 -
+                    - emphasis [ref=e1679]: 深圳天气
+                    - text: 预报未来15天
+              - link [ref=e1680] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=JeCmYcvlYlghEwmXnhTObNHpzYEVx7qDSXyx_lkz4Z3-5n4zIndaRBeYdUwG1L59
+            - generic [ref=e1685] [cursor=pointer]:
+              - text: 3天前
+              - generic [ref=e1686]:
+                - text: 深圳市的实时天气状况,
+                - emphasis [ref=e1687]: 深圳天气
+                - text: 预报24小时详情分阶段统计图。未来十五天天气数据列表内含深圳天气预报一周查询,以及深圳市每天的空气质量、湿度、风向风力、降雨量等详细数据查询。
+            - link "www.tianqi24.com/shenzhen/" [ref=e1692] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=JeCmYcvlYlghEwmXnhTObNHpzYEVx7qDSXyx_lkz4Z3-5n4zIndaRBeYdUwG1L59
+              - generic [ref=e1695]: 
+          - generic [ref=e1699]:
+            - generic [ref=e1701]:
+              - heading [level=3] [ref=e1702]:
+                - link [ref=e1703] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=27rZtFpu5i91WATqWA5Gf9kQOwSCxfskEs60jmAoIJNyssucuh_2UEra0LG78qQ8UnB8lfYEc2DDOKLYPTQwGK
+                  - generic [ref=e1705]:
+                    - emphasis [ref=e1706]: 【深圳天气】深圳天气
+                    - text: 预报,深圳天气预报一周,15天天气查询-2345天气预报天气预报一周,7天,10天,15天,未来一周天气预报查询_2345天气预报
+              - link:
+                - /url: http://www.baidu.com/link?url=27rZtFpu5i91WATqWA5Gf9kQOwSCxfskEs60jmAoIJNyssucuh_2UEra0LG78qQ8UnB8lfYEc2DDOKLYPTQwGK
+            - generic [ref=e1712] [cursor=pointer]:
+              - text: "2345"
+              - emphasis [ref=e1713]: 天气
+              - text: 预报提供广东
+              - emphasis [ref=e1714]: 深圳
+              - text: 未来15天天气,通过2345天气预报详细了解广东深圳各地区天气,温度,空气质量,降水,风力等!
+            - link "2345天气王" [ref=e1719] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=27rZtFpu5i91WATqWA5Gf9kQOwSCxfskEs60jmAoIJNyssucuh_2UEra0LG78qQ8UnB8lfYEc2DDOKLYPTQwGK
+              - generic [ref=e1722]: 
+          - generic [ref=e1724]:
+            - heading [level=3] [ref=e1725]:
+              - link [ref=e1726] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=ZzQZsklUmpxAN1XZ9KuPvBqxK0ayiBUZLca4I5bY2MTQh5v9SUNHM5yHN1vISJ1z7bVnJ-PKS403gexPuS0Hgp5inhWBuIy6_LMtcVM16eczn_htx1fFVipHYUIcft4mINVvPLgkYpIOha5heLJZElqVXkRejVHej-rCEODG4tC
+                - emphasis [ref=e1727]: 深圳天气
+                - text: 吧 - 百度贴吧
+            - generic [ref=e1728]:
+              - link [ref=e1730] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=ZzQZsklUmpxAN1XZ9KuPvBqxK0ayiBUZLca4I5bY2MTQh5v9SUNHM5yHN1vISJ1z7bVnJ-PKS403gexPuS0Hgp5inhWBuIy6_LMtcVM16eczn_htx1fFVipHYUIcft4mINVvPLgkYpIOha5heLJZElqVXkRejVHej-rCEODG4tC
+              - generic [ref=e1736]:
+                - paragraph [ref=e1737]: 天气和生活息息相关，一起关注吧
+                - paragraph [ref=e1738]:
+                  - generic [ref=e1739]: 关注用户：1640人
+                - paragraph [ref=e1740]:
+                  - generic [ref=e1741]: 累计发贴：1101
+                - paragraph [ref=e1742]:
+                  - link "精品贴" [ref=e1743] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=ZzQZsklUmpxAN1XZ9KuPvJCJx7hXAUXP72HD1NxHVCA6lknPIqYWEqWaEfnm0Hs4z2DEPCvwtCOdlVdhT8J5pdkbSbrHR5L5UinPX3fN4qsBTwERTNOUXrFdfIG33D3A
+                  - link "图片" [ref=e1744] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=GFanIv9_H0ptB5l9F8hRW2efwULOhIzitWLVxUm7BUN5M1jw-A9ksgFORykPg2l4dfxCKgHiVQUhHi3FppwWkzvANZo7D07770NAPQxU77IfjZB9weZNUXHVzu67FY4g
+            - generic [ref=e1745]:
+              - generic [ref=e1747]:
+                - link [ref=e1749] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=U7eueNZOp08fBzevTBTxS5OynUHm1W6HJZPE854eak88PeQmC9Xbv76orMlzWhHz5pGvzumgq2HWq3p5-2DovmaEFWr5qwTDivlCVcRc2Qdjmi3YQG-NCgzPB5kLVeXo
+                  - text: 【气象资料】2023年4月
+                  - emphasis [ref=e1750]: 深圳市
+                  - text: 城市气象监测报告
+                - generic [ref=e1751]:
+                  - generic [ref=e1752]:
+                    - text: 回复：
+                    - generic [ref=e1753]: "2"
+                  - generic [ref=e1754]:
+                    - text: 点击：
+                    - generic [ref=e1755]: "1348"
+              - generic [ref=e1757]:
+                - link [ref=e1759] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=ZzQZsklUmpxAN1XZ9KuPvJCJx7hXAUXP72HD1NxHVCA6lknPIqYWEqWaEfnm0Hs4MYbCQX0lJDOTAeHv3wxhtVW7Zp9hdx6DD55pPMahj0mtwRxxB_cwgwuP5y1SlyV2
+                  - text: 【气象资料】2023年5月
+                  - emphasis [ref=e1760]: 深圳市
+                  - text: 城市气象监测报告
+                - generic [ref=e1761]:
+                  - generic [ref=e1762]:
+                    - text: 回复：
+                    - generic [ref=e1763]: "4"
+                  - generic [ref=e1764]:
+                    - text: 点击：
+                    - generic [ref=e1765]: "1392"
+              - generic [ref=e1767]:
+                - link [ref=e1769] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=ZzQZsklUmpxAN1XZ9KuPvJCJx7hXAUXP72HD1NxHVCA6lknPIqYWEqWaEfnm0Hs4y85o8aS6KFQf1OILhaNrclF95ZwAnd8yZa9-F5-0MhvmkjH9B6dP_3V5CCwThFPz
+                  - text: 【讨论】2023年
+                  - emphasis [ref=e1770]: 深圳
+                  - text: 地区气象分析、预报和实况追...
+                - generic [ref=e1771]:
+                  - generic [ref=e1772]:
+                    - text: 回复：
+                    - generic [ref=e1773]: "7"
+                  - generic [ref=e1774]:
+                    - text: 点击：
+                    - generic [ref=e1775]: "2189"
+            - link [ref=e1777] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=ZzQZsklUmpxAN1XZ9KuPvBqxK0ayiBUZLca4I5bY2MTQh5v9SUNHM5yHN1vISJ1z7bVnJ-PKS403gexPuS0Hgp5inhWBuIy6_LMtcVM16eczn_htx1fFVipHYUIcft4mINVvPLgkYpIOha5heLJZElqVXkRejVHej-rCEODG4tC
+              - text: 查看更多
+              - emphasis [ref=e1778]: 深圳天气
+              - text: 吧的内容 >
+            - generic [ref=e1779]:
+              - generic [ref=e1780]: tieba.baidu.com/
+              - generic [ref=e1782] [cursor=pointer]: 
+          - generic [ref=e1786]:
+            - generic [ref=e1788]:
+              - heading [level=3] [ref=e1789]:
+                - link [ref=e1790] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=H9tNk0Of15jONHwkN6GYWBYxvmByQ9ZhwbMzMIKd4vywir4yWAwWxeHndgS_lZFka_QQ6TTFoi5og4chjPHhO_
+                  - generic [ref=e1792]:
+                    - text: 【
+                    - emphasis [ref=e1793]: 深圳天气
+                    - text: 预报40天】_深圳未来40天天气预报查询-2345天气预报
+              - link [ref=e1794] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=H9tNk0Of15jONHwkN6GYWBYxvmByQ9ZhwbMzMIKd4vywir4yWAwWxeHndgS_lZFka_QQ6TTFoi5og4chjPHhO_
+            - generic [ref=e1800] [cursor=pointer]:
+              - text: 2345天气预报提供广东
+              - emphasis [ref=e1801]: 深圳天气
+              - text: 预报40天,深圳未来40天天气预报查询服务,实时更新广东深圳未来一个月天气,精准天气查询就选2345天气预报!
+            - link "2345天气王" [ref=e1806] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=H9tNk0Of15jONHwkN6GYWBYxvmByQ9ZhwbMzMIKd4vywir4yWAwWxeHndgS_lZFka_QQ6TTFoi5og4chjPHhO_
+              - generic [ref=e1809]: 
+      - generic [ref=e1812]:
+        - link:
+          - /url: ""
+        - strong [ref=e1813]:
+          - generic [ref=e1814]: "1"
+        - link "2" [ref=e1815] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=10&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "3" [ref=e1817] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=20&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "4" [ref=e1819] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=30&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "5" [ref=e1821] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=40&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "6" [ref=e1823] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=50&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "7" [ref=e1825] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=60&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "8" [ref=e1827] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=70&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "9" [ref=e1829] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=80&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link "10" [ref=e1831] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=90&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=
+        - link [ref=e1833] [cursor=pointer]:
+          - /url: /s?wd=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&pn=10&oq=%E6%B7%B1%E5%9C%B3%E5%A4%A9%E6%B0%94&ie=utf-8&usm=2&fenlei=256&rsv_idx=1&rsv_pq=cbeaefbd00175e77&rsv_t=fa7b5od82L%2B19RNADnd4RtDf0lOYFrWCzr83qDVTXkwig6cZ9nGtcoAriX0&topic_pn=&rsv_page=1
+      - generic [ref=e1836]:
+        - generic [ref=e1837] [cursor=pointer]: 下载
+        - generic [ref=e1842] [cursor=pointer]: 辅助
+      - generic [ref=e1849]:
+        - link "帮助" [ref=e1850] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+        - link "举报" [ref=e1851] [cursor=pointer]:
+          - /url: https://help.baidu.com/jubao?source=search
+        - link "用户反馈" [ref=e1852] [cursor=pointer]:
+          - /url: javascript:;
+        - link "企业推广" [ref=e1853] [cursor=pointer]:
+          - /url: https://e.baidu.com/lp/search/?refer=1298

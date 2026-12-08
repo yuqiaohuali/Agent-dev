@@ -1,0 +1,138 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "新闻" [ref=e9] [cursor=pointer]:
+            - /url: http://news.baidu.com
+          - link "hao123" [ref=e10] [cursor=pointer]:
+            - /url: https://www.hao123.com?src=from_pc
+          - link "地图" [ref=e11] [cursor=pointer]:
+            - /url: http://map.baidu.com
+          - link "贴吧" [ref=e12] [cursor=pointer]:
+            - /url: http://tieba.baidu.com/
+          - link "视频" [ref=e13] [cursor=pointer]:
+            - /url: https://haokan.baidu.com/?sfrom=baidu-top
+          - link "图片" [ref=e14] [cursor=pointer]:
+            - /url: http://image.baidu.com/
+          - link "网盘" [ref=e15] [cursor=pointer]:
+            - /url: https://pan.baidu.com?from=1026962h
+          - link "库库AI" [ref=e16] [cursor=pointer]:
+            - /url: https://kuku.baidu.com/app?utm_source=baidu
+          - link "文心" [ref=e17] [cursor=pointer]:
+            - /url: https://chat.baidu.com/search?isShowHello=1&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22home_tab%22%7D
+          - link "百度搭子" [ref=e18] [cursor=pointer]:
+            - /url: https://dumate.baidu.com/app/login-bridge?track=1063479e
+        - generic [ref=e19]:
+          - link "更多" [ref=e20] [cursor=pointer]:
+            - /url: http://www.baidu.com/more/
+          - text: 
+      - generic [ref=e21]:
+        - generic [ref=e22] [cursor=pointer]: 设置
+        - link "登录" [ref=e23] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F&sms=5
+    - generic [ref=e26]:
+      - generic [ref=e33]:
+        - generic [ref=e36]:
+          - textbox "李治廷晒雪地抱娃照" [active] [ref=e38]
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e43] [cursor=pointer]
+              - generic [ref=e54] [cursor=pointer]
+            - button "百度一下" [ref=e59] [cursor=pointer]
+        - link "复杂问题就找文心助手，深入思考回答更优 " [ref=e63] [cursor=pointer]:
+          - /url: https://wenxin.baidu.com/?extParams=%7B%22enter_type%22%3A%22home_operate%22%7D
+          - generic [ref=e65]:
+            - generic [ref=e66]: 复杂问题就找文心助手，深入思考回答更优
+            - generic [ref=e67]: 
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - link "百度热搜":
+            - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_entry&source=home_rebang
+            - generic "百度热搜" [ref=e70] [cursor=pointer]: 
+          - generic [ref=e71] [cursor=pointer]:
+            - generic [ref=e72]: 
+            - text: 换一换
+        - list:
+          - listitem [ref=e73]:
+            - link " 习近平主持党外人士座谈会" [ref=e74] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%85%9A%E5%A4%96%E4%BA%BA%E5%A3%AB%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e75]: 
+              - text: 习近平主持党外人士座谈会
+          - listitem [ref=e77]:
+            - link "5 直击中国航展" [ref=e78] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e79]: "5"
+              - text: 直击中国航展
+            - generic [ref=e80]: 新
+          - listitem [ref=e81]:
+            - link "1 司机高速路上开智驾睡觉冲进施工区" [ref=e82] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e83]: "1"
+              - text: 司机高速路上开智驾睡觉冲进施工区
+            - generic [ref=e84]: 热
+          - listitem [ref=e85]:
+            - link "6 特斯拉市值一夜蒸发1.1万亿元" [ref=e86] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e87]: "6"
+              - text: 特斯拉市值一夜蒸发1.1万亿元
+          - listitem [ref=e89]:
+            - link "2 试飞员牺牲前说再做一遍一二三" [ref=e90] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e91]: "2"
+              - text: 试飞员牺牲前说再做一遍一二三
+            - generic [ref=e92]: 新
+          - listitem [ref=e93]:
+            - link "7 3.8万余份孕妇血样被非法走私出境" [ref=e94] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e95]: "7"
+              - text: 3.8万余份孕妇血样被非法走私出境
+          - listitem [ref=e97]:
+            - link "3 多地迎“雪假” 学生怎么过" [ref=e98] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e99]: "3"
+              - text: 多地迎“雪假” 学生怎么过
+          - listitem [ref=e101]:
+            - link "8 甲亢哥路边吃鸡柳好吃到尖叫爆鸣" [ref=e102] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B7%AF%E8%BE%B9%E5%90%83%E9%B8%A1%E6%9F%B3%E5%A5%BD%E5%90%83%E5%88%B0%E5%B0%96%E5%8F%AB%E7%88%86%E9%B8%A3&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e103]: "8"
+              - text: 甲亢哥路边吃鸡柳好吃到尖叫爆鸣
+          - listitem [ref=e105]:
+            - link "4 梁杰财案两名嫌疑人被控谋杀罪" [ref=e106] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E4%B8%A4%E5%90%8D%E5%AB%8C%E7%96%91%E4%BA%BA%E8%A2%AB%E6%8E%A7%E8%B0%8B%E6%9D%80%E7%BD%AA&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e107]: "4"
+              - text: 梁杰财案两名嫌疑人被控谋杀罪
+          - listitem [ref=e109]:
+            - link "9 桂D7B755隧道教科书式救援" [ref=e110] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=e111]: "9"
+              - text: 桂D7B755隧道教科书式救援
+    - generic [ref=e114]:
+      - paragraph [ref=e115]:
+        - link "关于百度" [ref=e116] [cursor=pointer]:
+          - /url: //home.baidu.com
+      - paragraph [ref=e117]:
+        - link "About Baidu" [ref=e118] [cursor=pointer]:
+          - /url: http://ir.baidu.com
+      - paragraph [ref=e119]:
+        - link "使用百度前必读" [ref=e120] [cursor=pointer]:
+          - /url: //www.baidu.com/duty
+      - paragraph [ref=e121]:
+        - link "帮助中心" [ref=e122] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+      - paragraph [ref=e123]:
+        - link "企业推广" [ref=e124] [cursor=pointer]:
+          - /url: https://e.baidu.com/?refer=1271
+      - paragraph [ref=e125]:
+        - link "京公网安备11010802050023号" [ref=e126] [cursor=pointer]:
+          - /url: https://beian.mps.gov.cn/#/query/webSearch?code=11010802050023
+      - paragraph [ref=e127]:
+        - link "京ICP证030173号" [ref=e128] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn
+      - paragraph [ref=e129]: 互联网新闻信息服务许可证11220180008
+      - paragraph [ref=e130]: 网络文化经营许可证： 京网文〔2026〕0171-042号
+      - generic [ref=e131]: 
+      - generic [ref=e132]: 
+  - generic [ref=e133]:
+    - generic [ref=e134]: 下载
+    - generic [ref=e140] [cursor=pointer]: 辅助
