@@ -7,10 +7,9 @@ from langchain_core.messages import HumanMessage, AIMessage, ToolMessage
 from langchain_mcp_adapters.tools import load_mcp_tools
 from mcp import StdioServerParameters, stdio_client, ClientSession
 
-from agent_test.base.common import com_llm
+from agent_test.tools.common import com_llm
 
 load_dotenv()
-
 
 async def mcp_github_client():
     github_token = os.environ.get("GITHUB_PERSONAL_ACCESS_TOKEN", "")

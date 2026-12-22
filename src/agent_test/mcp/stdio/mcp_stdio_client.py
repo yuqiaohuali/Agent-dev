@@ -5,7 +5,7 @@ from mcp import StdioServerParameters, ClientSession
 from mcp.client.stdio import stdio_client
 from langchain_mcp_adapters.tools import load_mcp_tools
 
-from agent_test.base.common import com_llm
+from agent_test.tools.common import com_llm
 
 
 async def create_mcp_stdio_client():

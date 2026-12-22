@@ -4,8 +4,9 @@ from dotenv import load_dotenv
 from langchain_core.tools import tool
 from langchain_openai import ChatOpenAI
 from pydantic import BaseModel, SecretStr, Field
-from langchain_community.agent_toolkits import FileManagementToolkit
 from langchain_core.prompts import ChatMessagePromptTemplate, ChatPromptTemplate
+
+from agent_test.tools.file_tools import create_file_tools
 
 load_dotenv()
 
@@ -52,5 +53,4 @@ def add(a, b):
 def create_calc_tools():
     return [add]
 
-file_toolkit = FileManagementToolkit(root_dir="D:/AiCode/ProAgent/agent_test/src/agent_test/.temp")
-file_tools = file_toolkit.get_tools()
+file_tools = create_file_tools(root_dir="src/agent_test/tools/.temp/")

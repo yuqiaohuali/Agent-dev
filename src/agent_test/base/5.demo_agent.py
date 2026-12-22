@@ -1,5 +1,5 @@
 from langchain.agents import create_agent
-from agent_test.base.common import com_llm, create_calc_tools, com_chat_prompt_template
+from agent_test.tools.common import com_llm, create_calc_tools, com_chat_prompt_template
 
 # ==========================================
 # 1. 创建 Agent

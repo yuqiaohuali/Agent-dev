@@ -4,7 +4,7 @@ from langchain.agents import create_agent
 from langchain_core.prompts import PromptTemplate
 from langchain_core.messages import HumanMessage  # 确保已导入
 from langchain_mcp_adapters.client import MultiServerMCPClient
-from agent_test.base.common import com_llm
+from agent_test.tools.common import com_llm
 
 import os
 
