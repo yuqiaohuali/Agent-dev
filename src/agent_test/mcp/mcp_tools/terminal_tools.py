@@ -5,7 +5,7 @@ from typing import Annotated
 from mcp.server.fastmcp import FastMCP
 from pydantic import Field
 
-mcp = FastMCP()
+mcp = FastMCP(log_level="WARNING")
 
 def run_applescript(script: str) -> tuple[str, str]:
     try:

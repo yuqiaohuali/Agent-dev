@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 
 from dotenv import load_dotenv
 from langchain_core.tools import tool
@@ -10,6 +11,7 @@ from agent_test.tools.file_tools import create_file_tools
 
 load_dotenv()
 
+os.environ.setdefault("LANGCHAIN_OPENAI_TCP_KEEPALIVE", "0")
 
 key = os.getenv("DASHSCOPE_API_KEY")
 
@@ -53,4 +55,4 @@ def add(a, b):
 def create_calc_tools():
     return [add]
 
-file_tools = create_file_tools(root_dir="src/agent_test/tools/.temp/")
+file_tools = create_file_tools(root_dir=Path(__file__).parent / ".temp")

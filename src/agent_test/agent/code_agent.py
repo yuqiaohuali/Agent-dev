@@ -3,14 +3,14 @@ import time
 
 from langchain.agents import create_agent
 from langchain_core.messages import AIMessage, ToolMessage
+from langchain_core.prompts import PromptTemplate
 from langchain_core.runnables import RunnableConfig
-from langgraph.checkpoint.memory import MemorySaver
 
+from agent_test.mcp.rag.rag_tools import query_rag_from_bailian
 from agent_test.tools.common import com_llm, file_tools
 from agent_test.tools.file_saver import FileSaver
-
-from agent_test.tools.shell_tools import get_stdio_shell_tools
-from agent_test.tools.terminal_tools import get_stdio_terminal_tools
+from agent_test.tools.powershell_tools import get_stdio_powershell_tools
+from agent_test.tools.rag_tools import get_stdio_rag_tools
 
 
 def format_debug_output(step_name: str, content: str, is_tool_call = False) -> None:
@@ -24,6 +24,20 @@ def format_debug_output(step_name: str, content: str, is_tool_call = False) -> N
     print("-" * 40)
 
 
+def stringify_content(content) -> str:
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        parts = []
+        for block in content:
+            if isinstance(block, dict) and block.get("type") == "text":
+                parts.append(block.get("text", ""))
+            else:
+                parts.append(str(block))
+        return "\n".join(parts)
+    return str(content)
+
+
 async def run_agent():
 
     saver = FileSaver()
@@ -32,18 +46,29 @@ async def run_agent():
 
     # shell_tools = await get_stdio_shell_tools()
 
-    terminal_tools = await get_stdio_terminal_tools()
+    # terminal_tools = await get_stdio_terminal_tools()
 
-    fools = file_tools + terminal_tools
+    powershell_tools = await get_stdio_powershell_tools()
+    rag_tools = await get_stdio_rag_tools()
+    tools = file_tools + powershell_tools + rag_tools
+
+    prompt = PromptTemplate.from_template(template="""
+    # 角色
+    你是一名优秀的工程师，你的名字叫做{name}
+    
+    # 要求
+    执行任务之前先使用 query_rag 工具查询知识库，根据知识库中的知识执行任务
+    """)
 
     agent = create_agent(
         model=com_llm,
-        tools=fools,
+        tools=tools,
         checkpointer=saver,
-        debug=True
+        debug=False,
+        system_prompt=prompt.format(name="Bot"),
     )
 
-    config = RunnableConfig(configurable={"thread_id": 9})
+    config = RunnableConfig(configurable={"thread_id": 3})
 
     while True:
         user_input = input("用户：")
@@ -77,18 +102,18 @@ async def run_agent():
 
                         elif isinstance(msg, ToolMessage):
                             tool_name = getattr(msg, "name", "unknown")
-                            tool_content = msg.content
+                            tool_content = stringify_content(msg.content)
 
                             current_time = time.time()
                             tool_duration = current_time - last_tool_time
                             last_tool_time = current_time
 
                             tool_result = f"""🔧 工具：{tool_name} 
-🚍 结果：
-{tool_content}
-✔️ 状态：执行完成，可以开始下一个任务
-⏰ 执行时间：{tool_duration:.2f}秒
-"""
+                                🚍 结果：
+                                {tool_content}
+                                ✔️ 状态：执行完成，可以开始下一个任务
+                                ⏰ 执行时间：{tool_duration:.2f}秒
+                            """
 
                             format_debug_output("工具执行结果", tool_result, True)
 
