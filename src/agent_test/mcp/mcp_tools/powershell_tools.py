@@ -212,11 +212,43 @@ class _CONSOLE_SCREEN_BUFFER_INFO(ctypes.Structure):
     ]
 
 
+class _KEY_EVENT_RECORD(ctypes.Structure):
+    _fields_ = [
+        ("bKeyDown", wintypes.BOOL),
+        ("wRepeatCount", wintypes.WORD),
+        ("wVirtualKeyCode", wintypes.WORD),
+        ("wVirtualScanCode", wintypes.WORD),
+        ("uChar", wintypes.WCHAR),
+        ("dwControlKeyState", wintypes.DWORD),
+    ]
+
+
+class _INPUT_RECORD(ctypes.Structure):
+    class _Event(ctypes.Union):
+        _fields_ = [("KeyEvent", _KEY_EVENT_RECORD)]
+
+    _anonymous_ = ("Event",)
+    _fields_ = [("EventType", wintypes.WORD), ("Event", _Event)]
+
+
 _kernel32 = ctypes.windll.kernel32
 _kernel32.CreateFileW.restype = wintypes.HANDLE
 _kernel32.GetConsoleWindow.restype = wintypes.HWND
 _kernel32.AttachConsole.argtypes = [wintypes.DWORD]
 _kernel32.AttachConsole.restype = wintypes.BOOL
+_kernel32.WriteConsoleInputW.argtypes = [
+    wintypes.HANDLE,
+    ctypes.POINTER(_INPUT_RECORD),
+    wintypes.DWORD,
+    ctypes.POINTER(wintypes.DWORD),
+]
+_kernel32.WriteConsoleInputW.restype = wintypes.BOOL
+
+_user32 = ctypes.windll.user32
+_user32.MapVirtualKeyW.argtypes = [wintypes.UINT, wintypes.UINT]
+_user32.MapVirtualKeyW.restype = wintypes.UINT
+_user32.VkKeyScanW.argtypes = [wintypes.WCHAR]
+_user32.VkKeyScanW.restype = ctypes.c_short
 
 
 def _read_console_text(pid: int, max_lines: int) -> str | None:
@@ -248,6 +280,71 @@ def _read_console_text(pid: int, max_lines: int) -> str | None:
         _kernel32.FreeConsole()
 
 
+_SPECIAL_KEYS = {
+    "return": (0x0D, "\r", 0),
+    "enter": (0x0D, "\r", 0),
+    "space": (0x20, " ", 0),
+    "up": (0x26, "\x00", 0x0100),
+    "down": (0x28, "\x00", 0x0100),
+    "left": (0x25, "\x00", 0x0100),
+    "right": (0x27, "\x00", 0x0100),
+    "tab": (0x09, "\t", 0),
+    "esc": (0x1B, "\x1b", 0),
+    "escape": (0x1B, "\x1b", 0),
+    "backspace": (0x08, "\b", 0),
+    "delete": (0x2E, "\x00", 0x0100),
+    "home": (0x24, "\x00", 0x0100),
+    "end": (0x23, "\x00", 0x0100),
+}
+
+
+def _key_to_event(key: str) -> tuple[int, str, int]:
+    special = _SPECIAL_KEYS.get(key.strip().lower())
+    if special:
+        return special
+    if len(key) == 1:
+        vk = _user32.VkKeyScanW(key)
+        if vk != -1:
+            return vk & 0xFF, key, 0
+    raise ValueError(f"不支持的按键: {key}")
+
+
+def _write_console_keys(pid: int, key_codes: list[str]) -> str:
+    """向目标 PowerShell 进程的控制台输入缓冲区写入按键事件"""
+    events = [_key_to_event(key) for key in key_codes]
+
+    _kernel32.FreeConsole()
+    if not _kernel32.AttachConsole(pid):
+        return "附加到 PowerShell 控制台失败"
+    try:
+        handle = _kernel32.CreateFileW("CONIN$", 0x80000000 | 0x40000000, 3, None, 3, 0, None)
+        if handle in (0, -1, None) or handle == wintypes.HANDLE(-1).value:
+            return "打开 PowerShell 控制台输入失败"
+        try:
+            for vk, char, state in events:
+                scan = _user32.MapVirtualKeyW(vk, 0)
+                records = (_INPUT_RECORD * 2)(
+                    _INPUT_RECORD(EventType=1, KeyEvent=_KEY_EVENT_RECORD(
+                        bKeyDown=True, wRepeatCount=1, wVirtualKeyCode=vk,
+                        wVirtualScanCode=scan, uChar=char, dwControlKeyState=state,
+                    )),
+                    _INPUT_RECORD(EventType=1, KeyEvent=_KEY_EVENT_RECORD(
+                        bKeyDown=False, wRepeatCount=1, wVirtualKeyCode=vk,
+                        wVirtualScanCode=scan, uChar=char, dwControlKeyState=state,
+                    )),
+                )
+                written = wintypes.DWORD()
+                if not _kernel32.WriteConsoleInputW(handle, records, 2, ctypes.byref(written)):
+                    return f"发送按键失败: {key_codes}"
+                time.sleep(0.3)
+        finally:
+            _kernel32.CloseHandle(handle)
+    finally:
+        _kernel32.FreeConsole()
+
+    return f"已向 PowerShell 窗口发送按键: {key_codes}"
+
+
 @mcp.tool(name="get_powershell_text", description="获取 PowerShell 窗口中命令执行的文本结果")
 def get_powershell_text(max_lines:
 Annotated[int, Field(description="最多返回的行数，从屏幕缓冲区末尾往前取", examples=[60])] = 60) -> str:
@@ -263,6 +360,20 @@ Annotated[int, Field(description="最多返回的行数，从屏幕缓冲区末�
         return text or "（终端内容为空）"
     except Exception as e:
         return f"获取 PowerShell 文本失败: {str(e)}"
+
+
+@mcp.tool(name="send_powershell_keyboard_key", description="向 PowerShell 窗口发送一组按键，用于处理终端中的交互式选择（方向键移动、空格勾选、回车确认）")
+def send_powershell_keyboard_key(key_codes:
+Annotated[list[str], Field(description="按顺序发送的按键列表", examples=[["down", "down", "space", "return"]])]) -> str:
+    """向 PowerShell 窗口发送按键，由 PowerShell 窗口自行处理交互式选择"""
+    try:
+        pid = _get_tracked_pid()
+        if pid is None:
+            return "没有找到 PowerShell 窗口，请先打开 PowerShell 窗口"
+
+        return _write_console_keys(pid, key_codes)
+    except Exception as e:
+        return f"发送 PowerShell 按键失败: {str(e)}"
 
 
 if __name__ == "__main__":
