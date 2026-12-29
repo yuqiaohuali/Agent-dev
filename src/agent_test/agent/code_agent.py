@@ -9,9 +9,11 @@ from langchain_core.runnables import RunnableConfig
 from langgraph.checkpoint.memory import MemorySaver
 
 from agent_test.mcp.rag.rag_tools import query_rag_from_bailian
+from agent_test.tools.browser_tools import get_stdio_browser_tools
 from agent_test.tools.common import com_llm, file_tools
 from agent_test.tools.file_saver import FileSaver
 from agent_test.tools.powershell_tools import get_stdio_powershell_tools
+from agent_test.tools.rag_self_tools import get_stdio_rag_self_tools
 from agent_test.tools.rag_tools import get_stdio_rag_tools
 
 
@@ -51,9 +53,15 @@ async def run_agent():
     # terminal_tools = await get_stdio_terminal_tools()
 
     powershell_tools = await get_stdio_powershell_tools()
-    print(powershell_tools)
-    rag_tools = await get_stdio_rag_tools()
-    tools = file_tools + powershell_tools + rag_tools
+
+    browser_tools = await get_stdio_browser_tools()
+
+
+    print(browser_tools)
+    # rag_tools = await get_stdio_rag_tools()
+    rag_self_tools = await get_stdio_rag_self_tools()
+
+    tools = file_tools + powershell_tools + browser_tools + rag_self_tools
 
     prompt = PromptTemplate.from_template(template="""
 # 角色
@@ -72,7 +80,7 @@ async def run_agent():
         system_prompt=prompt.format(name="Bot"),
     )
 
-    config = RunnableConfig(configurable={"thread_id": 3}, recursion_limit=1)  # , "recursion_limit": 10
+    config = RunnableConfig(configurable={"thread_id": 3}, recursion_limit=200)
 
     while True:
         user_input = input("用户：")
@@ -95,6 +103,8 @@ f"""# 要求
 
 # 用户问题
 {user_input}"""
+
+        user_prompt = user_input
 
         # 在 D:\AiCode\ProAgent\agent_test\src\agent_test\tools\.temp\project 目录下创建 vue3 项目
 

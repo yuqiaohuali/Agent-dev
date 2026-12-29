@@ -1,4 +1,5 @@
 import os
+import sys
 from typing import Annotated
 
 import hashlib
@@ -250,20 +251,21 @@ def upload_rag_file_to_bailian(client, workspace_id, category_id, file_path):
         file_path: 文件路径
 
     返回：
-        DescribeFileResponse: 文件的上传状态响应
+        str: 导入后得到的文件 ID（file_id）
     """
-    print("=" * 100)
+    # 这些日志输出到 stderr，避免作为 MCP stdio server 运行时污染 stdout 的 JSON-RPC 数据
+    print("=" * 100, file=sys.stderr)
     # 1. 申请文件租约
     lease = apply_lease_by_file_path(client, category_id, workspace_id, file_path)
     headers = lease.body.data.param.headers
     lease_id = lease.body.data.file_upload_lease_id
     upload_url = lease.body.data.param.url
-    print("-" * 60)
-    print("文件租约申请成功")
-    print("headers: ", headers)
-    print("lease_id: ", lease_id)
-    print("upload_url: ", upload_url)
-    print("-" * 60)
+    print("-" * 60, file=sys.stderr)
+    print("文件租约申请成功", file=sys.stderr)
+    print("headers: ", headers, file=sys.stderr)
+    print("lease_id: ", lease_id, file=sys.stderr)
+    print("upload_url: ", upload_url, file=sys.stderr)
+    print("-" * 60, file=sys.stderr)
 
     # 2. 上传文件到百炼数据中心（实际是上传到租约给出的 OSS 地址）
     upload_file_to_bailian(upload_url, headers, file_path)
@@ -271,21 +273,21 @@ def upload_rag_file_to_bailian(client, workspace_id, category_id, file_path):
     # 3. 将文件添加到指定分类，建立数据中心的文件记录
     add_file_response = add_file_to_bailian_category(client, lease_id, "DASHSCOPE_DOCMIND", category_id, WORKSPACE_ID)
     file_id = add_file_response.body.data.file_id
-    print("-" * 60)
-    print("文件分类添加成功")
-    print("file_id: ", file_id)
-    print("-" * 60)
-    print()
+    print("-" * 60, file=sys.stderr)
+    print("文件分类添加成功", file=sys.stderr)
+    print("file_id: ", file_id, file=sys.stderr)
+    print("-" * 60, file=sys.stderr)
+    print(file=sys.stderr)
 
     # 4. 获取文件上传的状态（可从中查看解析状态等信息）
     describe_file_response = describe_file(client, workspace_id, file_id)
-    print("-" * 60)
-    print("获取文件状态成功")
-    print("describe_file_response: ", describe_file_response.body)
-    print("-" * 60)
-    print()
-    print("=" * 100)
-    return describe_file_response
+    print("-" * 60, file=sys.stderr)
+    print("获取文件状态成功", file=sys.stderr)
+    print("describe_file_response: ", describe_file_response.body, file=sys.stderr)
+    print("-" * 60, file=sys.stderr)
+    print(file=sys.stderr)
+    print("=" * 100, file=sys.stderr)
+    return file_id
 
 def create_index(client, workspace_id, name, file_id, structure_type='unstructured', source_type='DATA_CENTER_FILE', sink_type='BUILT_IN'):
     """
@@ -375,11 +377,31 @@ def list_indices(client, workspace_id):
 
     return client.list_indices_with_options(workspace_id, list_indices_request, headers, runtime)
 
+def submit_index_add_documents_job(client, workspace_id, index_id, file_id, source_type='DATA_CENTER_FILE'):
+    headers = {}
+    runtime = utils_models.RuntimeOptions()
+    submit_index_add_documents_job_request = bailian_models.SubmitIndexAddDocumentsJobRequest(
+        index_id=index_id,
+        document_ids=[file_id],
+        source_type=source_type,
+    )
+
+    return client.submit_index_add_documents_job_with_options(workspace_id, submit_index_add_documents_job_request, headers, runtime)
+
+def add_document_to_index(client, workspace_id, index_id, file_id):
+    headers = {}
+    runtime = utils_models.RuntimeOptions()
+
+    job_response = submit_index_add_documents_job(client, workspace_id, index_id, file_id)
+    job_id = job_response.body.data.id
+    job_status = get_index_job_status(client, workspace_id, index_id, job_id)
+    return job_status.body.data
+
 if __name__ == '__main__':
     # 本地调试代码：
     # 直接运行本文件时执行下面的测试；作为 MCP server 被 agent 启动时需取消 mcp.run 的注释
-    # mcp.run(transport="stdio")
-    bailian_client = create_client()
+    mcp.run(transport="stdio")
+    # bailian_client = create_client()
     # print(bailian_client)
     # workspace_id = WORKSPACE_ID
     # index_id = '7dnd2wq4nv'
@@ -394,7 +416,7 @@ if __name__ == '__main__':
     # create_index_response = create_index(bailian_client, WORKSPACE_ID, "智能体控制的知识库", 'file_1baa4398187548d19a4fac0032255f57_18025810')
     # print(create_index_response)
 
-    rag_index_id = 'w2g3a76ioz'
+    # rag_index_id = 'w2g3a76ioz'
 
     # job_response = submit_index(bailian_client, WORKSPACE_ID, rag_index_id)
     # job_id = job_response.body.data.id
@@ -404,5 +426,14 @@ if __name__ == '__main__':
     # job_status = get_index_job_status(bailian_client, WORKSPACE_ID, rag_index_id, rag_job_id)
     # print(job_status.body.data)
 
-    list_indices_response = list_indices(bailian_client, WORKSPACE_ID)
-    print(list_indices_response)
+    # list_indices_response = list_indices(bailian_client, WORKSPACE_ID)
+    # print(list_indices_response)
+
+    # rag_file_id = 'file_fe08af926f314c61b738a695f72908ac_18025810'
+
+    # response = submit_index_add_documents_job(bailian_client, WORKSPACE_ID, rag_index_id, rag_file_id)
+    # print(response)
+
+    # rag_job_id = '5d6d79cc301544ae86119303c55e3f51'
+    # job_status = get_index_job_status(bailian_client, WORKSPACE_ID, rag_index_id, rag_job_id)
+    # print(job_status.body.data)

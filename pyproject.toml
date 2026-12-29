@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.11"
 dependencies = [
     "alibabacloud-bailian20231229==1.8.2",
+    "bs4>=0.0.2",
     "dashscope>=2.1.7",
     "deepagents>=0.7.44",
     "docutils>=0.23.1",
@@ -32,6 +33,7 @@ dependencies = [
     "pyautogui>=0.9.54",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
+    "selenium>=4.55.0",
     "types-docutils~=0.23.1",
 ]
 [[tool.uv.index]]
